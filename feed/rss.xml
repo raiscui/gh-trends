@@ -5,8 +5,92 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 08:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:43:31 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>google-gemini/demolab</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">google-gemini/demolab</guid>
+    </item>
+    <item>
+      <title>Tracer-Cloud/opensre</title>
+      <link>https://github.com/Tracer-Cloud/opensre</link>
+      <description>The open-source agent for CI/CD reliability.</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">Tracer-Cloud/opensre</guid>
+    </item>
+    <item>
+      <title>obsidianmd/obsidian-skills</title>
+      <link>https://github.com/obsidianmd/obsidian-skills</link>
+      <description>Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">obsidianmd/obsidian-skills</guid>
+    </item>
+    <item>
+      <title>elripalda/RecompLauncher</title>
+      <link>https://github.com/elripalda/RecompLauncher</link>
+      <description>PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">elripalda/RecompLauncher</guid>
+    </item>
+    <item>
+      <title>net-merge/net-merge</title>
+      <link>https://github.com/net-merge/net-merge</link>
+      <description>Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">net-merge/net-merge</guid>
+    </item>
+    <item>
+      <title>elviscjn-cjn/antigravity-context-viewer</title>
+      <link>https://github.com/elviscjn-cjn/antigravity-context-viewer</link>
+      <description>Context &amp; usage dashboard for Google Antigravity 2.x. Monitor real-time context windows, model quotas, generation speed, desktop &amp; CLI token history, and estimated API costs—with per-model context limits. Google Antigravity 2.x 上下文与用量看板，支持模型额度、生成速度、桌面/CLI 用量统计、按模型设上下文、客户端汉化及免 TUN 本地代理。</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">elviscjn-cjn/antigravity-context-viewer</guid>
+    </item>
+    <item>
+      <title>xikhar/papercraft</title>
+      <link>https://github.com/xikhar/papercraft</link>
+      <description>Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">xikhar/papercraft</guid>
+    </item>
+    <item>
+      <title>realidkroo/Mochy-Music</title>
+      <link>https://github.com/realidkroo/Mochy-Music</link>
+      <description>A modern, cool, sleek music player. made with &lt;3</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">realidkroo/Mochy-Music</guid>
+    </item>
+    <item>
+      <title>grapedjuice/ytm-rs</title>
+      <link>https://github.com/grapedjuice/ytm-rs</link>
+      <description>Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">grapedjuice/ytm-rs</guid>
+    </item>
+    <item>
+      <title>huaotem-bot/GeZi-downloader</title>
+      <link>https://github.com/huaotem-bot/GeZi-downloader</link>
+      <description>鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">huaotem-bot/GeZi-downloader</guid>
+    </item>
+    <item>
+      <title>bridge-mind/leonida</title>
+      <link>https://github.com/bridge-mind/leonida</link>
+      <description>LEONIDA — a GTA VI-style open-world crime sandbox that runs in the browser (Three.js + Rapier). Non-commercial fan project.</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">bridge-mind/leonida</guid>
+    </item>
+    <item>
+      <title>intel/intel-one-mono</title>
+      <link>https://github.com/intel/intel-one-mono</link>
+      <description>Intel One Mono font repository</description>
+      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
+      <guid isPermaLink="false">intel/intel-one-mono</guid>
+    </item>
     <item>
       <title>xcl-dev/xcl</title>
       <link>https://github.com/xcl-dev/xcl</link>
@@ -300,62 +384,6 @@
       <description>姿势、服装、人像参考图库，附中英文提示词，可在浏览器里 AI 试穿 · Pose, outfit &amp; portrait reference library with bilingual prompts and in-browser AI try-on</description>
       <pubDate>Tue, 24 Nov 2026 10:07:25 GMT</pubDate>
       <guid isPermaLink="false">atuizz/posewear</guid>
-    </item>
-    <item>
-      <title>BaaRai/ARTEX</title>
-      <link>https://github.com/BaaRai/ARTEX</link>
-      <description>ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0)</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">BaaRai/ARTEX</guid>
-    </item>
-    <item>
-      <title>libracoder/kiri</title>
-      <link>https://github.com/libracoder/kiri</link>
-      <description>A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">libracoder/kiri</guid>
-    </item>
-    <item>
-      <title>simplexai-labs/linger</title>
-      <link>https://github.com/simplexai-labs/linger</link>
-      <description>Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">simplexai-labs/linger</guid>
-    </item>
-    <item>
-      <title>jingyaogong/minimind</title>
-      <link>https://github.com/jingyaogong/minimind</link>
-      <description>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">jingyaogong/minimind</guid>
-    </item>
-    <item>
-      <title>zhouxiaoka/autoclip</title>
-      <link>https://github.com/zhouxiaoka/autoclip</link>
-      <description>AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping &amp; content repurposing.</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">zhouxiaoka/autoclip</guid>
-    </item>
-    <item>
-      <title>mjmirza/app-store-compliance</title>
-      <link>https://github.com/mjmirza/app-store-compliance</link>
-      <description>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 111 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">mjmirza/app-store-compliance</guid>
-    </item>
-    <item>
-      <title>imxieyi/Kernarium</title>
-      <link>https://github.com/imxieyi/Kernarium</link>
-      <description>Run real Linux kernel natively on iOS</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">imxieyi/Kernarium</guid>
-    </item>
-    <item>
-      <title>toeverything/AFFiNE</title>
-      <link>https://github.com/toeverything/AFFiNE</link>
-      <description>There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.</description>
-      <pubDate>Sun, 22 Nov 2026 07:07:03 GMT</pubDate>
-      <guid isPermaLink="false">toeverything/AFFiNE</guid>
     </item>
   </channel>
 </rss>

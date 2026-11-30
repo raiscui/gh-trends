@@ -5,8 +5,64 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:43:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:44:52 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>BaaRai/ARTEX</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <description>Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">BaaRai/ARTEX</guid>
+    </item>
+    <item>
+      <title>mjmirza/app-store-compliance</title>
+      <link>https://github.com/mjmirza/app-store-compliance</link>
+      <description>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.</description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">mjmirza/app-store-compliance</guid>
+    </item>
+    <item>
+      <title>jingyaogong/minimind</title>
+      <link>https://github.com/jingyaogong/minimind</link>
+      <description>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">jingyaogong/minimind</guid>
+    </item>
+    <item>
+      <title>zhouxiaoka/autoclip</title>
+      <link>https://github.com/zhouxiaoka/autoclip</link>
+      <description>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">zhouxiaoka/autoclip</guid>
+    </item>
+    <item>
+      <title>pithings/unkernel</title>
+      <link>https://github.com/pithings/unkernel</link>
+      <description>A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">pithings/unkernel</guid>
+    </item>
+    <item>
+      <title>RMvdesi/obsidian-prism</title>
+      <link>https://github.com/RMvdesi/obsidian-prism</link>
+      <description>Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots &amp; dual-mode thought suite for Antigravity (GPL-3.0)</description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">RMvdesi/obsidian-prism</guid>
+    </item>
+    <item>
+      <title>toeverything/AFFiNE</title>
+      <link>https://github.com/toeverything/AFFiNE</link>
+      <description>There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. </description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">toeverything/AFFiNE</guid>
+    </item>
+    <item>
+      <title>google-labs-code/stitch-skills</title>
+      <link>https://github.com/google-labs-code/stitch-skills</link>
+      <description>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
+      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
+      <guid isPermaLink="false">google-labs-code/stitch-skills</guid>
+    </item>
     <item>
       <title>google-gemini/demolab</title>
       <link>https://github.com/google-gemini/demolab</link>

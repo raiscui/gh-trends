@@ -5,8 +5,85 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:44:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:14:59 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>stablyai/orca</title>
+      <link>https://github.com/stablyai/orca</link>
+      <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">stablyai/orca</guid>
+    </item>
+    <item>
+      <title>firecrawl/firecrawl</title>
+      <link>https://github.com/firecrawl/firecrawl</link>
+      <description>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">firecrawl/firecrawl</guid>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">pingdotgg/t3code</guid>
+    </item>
+    <item>
+      <title>emilkowalski/skills</title>
+      <link>https://github.com/emilkowalski/skills</link>
+      <description>Skills for Designers and Engineers.</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">emilkowalski/skills</guid>
+    </item>
+    <item>
+      <title>erkamyaman/rust-anything</title>
+      <link>https://github.com/erkamyaman/rust-anything</link>
+      <description>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">erkamyaman/rust-anything</guid>
+    </item>
+    <item>
+      <title>gary23w/f-ck_data_brokers</title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <description>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">gary23w/f-ck_data_brokers</guid>
+    </item>
+    <item>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <description>Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">mattpocock/skills</guid>
+    </item>
+    <item>
+      <title>Eynnzerr/TelemetryCleaner</title>
+      <link>https://github.com/Eynnzerr/TelemetryCleaner</link>
+      <description>基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">Eynnzerr/TelemetryCleaner</guid>
+    </item>
+    <item>
+      <title>nexu-io/opengame</title>
+      <link>https://github.com/nexu-io/opengame</link>
+      <description>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more).</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/opengame</guid>
+    </item>
+    <item>
+      <title>togg53192-cmd/jailbreaks</title>
+      <link>https://github.com/togg53192-cmd/jailbreaks</link>
+      <description>LIST OF ALL MY JAILBREAKS</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">togg53192-cmd/jailbreaks</guid>
+    </item>
+    <item>
+      <title>heygen-com/hyperframes</title>
+      <link>https://github.com/heygen-com/hyperframes</link>
+      <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
+      <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
+      <guid isPermaLink="false">heygen-com/hyperframes</guid>
+    </item>
     <item>
       <title>alesha-pro/llm.asm</title>
       <link>https://github.com/alesha-pro/llm.asm</link>
@@ -17,7 +94,7 @@
     <item>
       <title>garinasset/leak-check</title>
       <link>https://github.com/garinasset/leak-check</link>
-      <description>厘查 API © 嘉林数据 </description>
+      <description>厘查 API © 嘉林数据</description>
       <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
       <guid isPermaLink="false">garinasset/leak-check</guid>
     </item>
@@ -328,48 +405,6 @@
       <description>let your agent control your phone</description>
       <pubDate>Fri, 27 Nov 2026 08:49:43 GMT</pubDate>
       <guid isPermaLink="false">phone-harness/phone-harness</guid>
-    </item>
-    <item>
-      <title>elementalsouls/Claude-BugHunter</title>
-      <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <description>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
-      <pubDate>Thu, 26 Nov 2026 08:37:56 GMT</pubDate>
-      <guid isPermaLink="false">elementalsouls/Claude-BugHunter</guid>
-    </item>
-    <item>
-      <title>havenicec/google-qr-sms-helper</title>
-      <link>https://github.com/havenicec/google-qr-sms-helper</link>
-      <description>Chrome Extension (MV3) to switch Google&apos;s mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile &amp; [3,null,4] RPC fallback.</description>
-      <pubDate>Thu, 26 Nov 2026 08:37:56 GMT</pubDate>
-      <guid isPermaLink="false">havenicec/google-qr-sms-helper</guid>
-    </item>
-    <item>
-      <title>XinaTian/MROffice</title>
-      <link>https://github.com/XinaTian/MROffice</link>
-      <description>MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.</description>
-      <pubDate>Thu, 26 Nov 2026 08:37:56 GMT</pubDate>
-      <guid isPermaLink="false">XinaTian/MROffice</guid>
-    </item>
-    <item>
-      <title>Likely7/Veyra-NRVideo</title>
-      <link>https://github.com/Likely7/Veyra-NRVideo</link>
-      <description>Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.</description>
-      <pubDate>Thu, 26 Nov 2026 08:37:56 GMT</pubDate>
-      <guid isPermaLink="false">Likely7/Veyra-NRVideo</guid>
-    </item>
-    <item>
-      <title>Flagsmith/flagsmith</title>
-      <link>https://github.com/Flagsmith/flagsmith</link>
-      <description>Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.</description>
-      <pubDate>Thu, 26 Nov 2026 08:37:56 GMT</pubDate>
-      <guid isPermaLink="false">Flagsmith/flagsmith</guid>
-    </item>
-    <item>
-      <title>Lemxy/WinRust</title>
-      <link>https://github.com/Lemxy/WinRust</link>
-      <description>Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.</description>
-      <pubDate>Thu, 26 Nov 2026 08:37:56 GMT</pubDate>
-      <guid isPermaLink="false">Lemxy/WinRust</guid>
     </item>
   </channel>
 </rss>

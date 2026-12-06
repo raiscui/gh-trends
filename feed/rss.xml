@@ -5,8 +5,57 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:04:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:51:15 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>elementalsouls/Claude-BugHunter</title>
+      <link>https://github.com/elementalsouls/Claude-BugHunter</link>
+      <description>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
+      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
+      <guid isPermaLink="false">elementalsouls/Claude-BugHunter</guid>
+    </item>
+    <item>
+      <title>kunkundi/crossdesk</title>
+      <link>https://github.com/kunkundi/crossdesk</link>
+      <description>A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。</description>
+      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
+      <guid isPermaLink="false">kunkundi/crossdesk</guid>
+    </item>
+    <item>
+      <title>havenicec/google-qr-sms-helper</title>
+      <link>https://github.com/havenicec/google-qr-sms-helper</link>
+      <description>Chrome Extension (MV3) to switch Google&apos;s mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile &amp; [3,null,4] RPC fallback.</description>
+      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
+      <guid isPermaLink="false">havenicec/google-qr-sms-helper</guid>
+    </item>
+    <item>
+      <title>gelenmedya/rustyfiles</title>
+      <link>https://github.com/gelenmedya/rustyfiles</link>
+      <description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
+      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
+      <guid isPermaLink="false">gelenmedya/rustyfiles</guid>
+    </item>
+    <item>
+      <title>Koimsurai/Arke</title>
+      <link>https://github.com/Koimsurai/Arke</link>
+      <description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</description>
+      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
+      <guid isPermaLink="false">Koimsurai/Arke</guid>
+    </item>
+    <item>
+      <title>INK-Q/agy-fast</title>
+      <link>https://github.com/INK-Q/agy-fast</link>
+      <description>Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.</description>
+      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
+      <guid isPermaLink="false">INK-Q/agy-fast</guid>
+    </item>
+    <item>
+      <title>dmtrKovalenko/fframes</title>
+      <link>https://github.com/dmtrKovalenko/fframes</link>
+      <description>programmatic video rendering framework that is actually fast</description>
+      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
+      <guid isPermaLink="false">dmtrKovalenko/fframes</guid>
+    </item>
     <item>
       <title>Reukix/Reloc</title>
       <link>https://github.com/Reukix/Reloc</link>
@@ -45,7 +94,7 @@
     <item>
       <title>KevRojo/Dulus</title>
       <link>https://github.com/KevRojo/Dulus</link>
-      <description>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work </description>
+      <description>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work</description>
       <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
       <guid isPermaLink="false">KevRojo/Dulus</guid>
     </item>
@@ -349,139 +398,6 @@
       <description>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
       <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
       <guid isPermaLink="false">google-labs-code/stitch-skills</guid>
-    </item>
-    <item>
-      <title>google-gemini/demolab</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">google-gemini/demolab</guid>
-    </item>
-    <item>
-      <title>Tracer-Cloud/opensre</title>
-      <link>https://github.com/Tracer-Cloud/opensre</link>
-      <description>The open-source agent for CI/CD reliability.</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">Tracer-Cloud/opensre</guid>
-    </item>
-    <item>
-      <title>obsidianmd/obsidian-skills</title>
-      <link>https://github.com/obsidianmd/obsidian-skills</link>
-      <description>Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">obsidianmd/obsidian-skills</guid>
-    </item>
-    <item>
-      <title>elripalda/RecompLauncher</title>
-      <link>https://github.com/elripalda/RecompLauncher</link>
-      <description>PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">elripalda/RecompLauncher</guid>
-    </item>
-    <item>
-      <title>net-merge/net-merge</title>
-      <link>https://github.com/net-merge/net-merge</link>
-      <description>Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">net-merge/net-merge</guid>
-    </item>
-    <item>
-      <title>elviscjn-cjn/antigravity-context-viewer</title>
-      <link>https://github.com/elviscjn-cjn/antigravity-context-viewer</link>
-      <description>Context &amp; usage dashboard for Google Antigravity 2.x. Monitor real-time context windows, model quotas, generation speed, desktop &amp; CLI token history, and estimated API costs—with per-model context limits. Google Antigravity 2.x 上下文与用量看板，支持模型额度、生成速度、桌面/CLI 用量统计、按模型设上下文、客户端汉化及免 TUN 本地代理。</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">elviscjn-cjn/antigravity-context-viewer</guid>
-    </item>
-    <item>
-      <title>xikhar/papercraft</title>
-      <link>https://github.com/xikhar/papercraft</link>
-      <description>Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">xikhar/papercraft</guid>
-    </item>
-    <item>
-      <title>realidkroo/Mochy-Music</title>
-      <link>https://github.com/realidkroo/Mochy-Music</link>
-      <description>A modern, cool, sleek music player. made with &lt;3</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">realidkroo/Mochy-Music</guid>
-    </item>
-    <item>
-      <title>grapedjuice/ytm-rs</title>
-      <link>https://github.com/grapedjuice/ytm-rs</link>
-      <description>Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">grapedjuice/ytm-rs</guid>
-    </item>
-    <item>
-      <title>huaotem-bot/GeZi-downloader</title>
-      <link>https://github.com/huaotem-bot/GeZi-downloader</link>
-      <description>鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">huaotem-bot/GeZi-downloader</guid>
-    </item>
-    <item>
-      <title>bridge-mind/leonida</title>
-      <link>https://github.com/bridge-mind/leonida</link>
-      <description>LEONIDA — a GTA VI-style open-world crime sandbox that runs in the browser (Three.js + Rapier). Non-commercial fan project.</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">bridge-mind/leonida</guid>
-    </item>
-    <item>
-      <title>intel/intel-one-mono</title>
-      <link>https://github.com/intel/intel-one-mono</link>
-      <description>Intel One Mono font repository</description>
-      <pubDate>Sun, 29 Nov 2026 07:43:31 GMT</pubDate>
-      <guid isPermaLink="false">intel/intel-one-mono</guid>
-    </item>
-    <item>
-      <title>xcl-dev/xcl</title>
-      <link>https://github.com/xcl-dev/xcl</link>
-      <description>Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL</description>
-      <pubDate>Sat, 28 Nov 2026 08:06:07 GMT</pubDate>
-      <guid isPermaLink="false">xcl-dev/xcl</guid>
-    </item>
-    <item>
-      <title>EL4CTEO/fast-anything</title>
-      <link>https://github.com/EL4CTEO/fast-anything</link>
-      <description>Don&apos;t rewrite it in Rust. Rewrite the 5% that&apos;s slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.</description>
-      <pubDate>Sat, 28 Nov 2026 08:06:07 GMT</pubDate>
-      <guid isPermaLink="false">EL4CTEO/fast-anything</guid>
-    </item>
-    <item>
-      <title>XiaoYouChR/Ghost-Downloader-3</title>
-      <link>https://github.com/XiaoYouChR/Ghost-Downloader-3</link>
-      <description>The only downloader you need. 下载器的集大成者。</description>
-      <pubDate>Sat, 28 Nov 2026 08:06:07 GMT</pubDate>
-      <guid isPermaLink="false">XiaoYouChR/Ghost-Downloader-3</guid>
-    </item>
-    <item>
-      <title>ersinkoc/phonebox</title>
-      <link>https://github.com/ersinkoc/phonebox</link>
-      <description>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.</description>
-      <pubDate>Sat, 28 Nov 2026 08:06:07 GMT</pubDate>
-      <guid isPermaLink="false">ersinkoc/phonebox</guid>
-    </item>
-    <item>
-      <title>nexu-io/openmotion</title>
-      <link>https://github.com/nexu-io/openmotion</link>
-      <description>The open-source Claude Motion &amp; CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.</description>
-      <pubDate>Sat, 28 Nov 2026 08:06:07 GMT</pubDate>
-      <guid isPermaLink="false">nexu-io/openmotion</guid>
-    </item>
-    <item>
-      <title>LadybirdBrowser/ladybird</title>
-      <link>https://github.com/LadybirdBrowser/ladybird</link>
-      <description>Truly independent web browser</description>
-      <pubDate>Sat, 28 Nov 2026 08:06:07 GMT</pubDate>
-      <guid isPermaLink="false">LadybirdBrowser/ladybird</guid>
-    </item>
-    <item>
-      <title>WhiteBr1ck/agy-powertools</title>
-      <link>https://github.com/WhiteBr1ck/agy-powertools</link>
-      <description>Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板</description>
-      <pubDate>Sat, 28 Nov 2026 08:06:07 GMT</pubDate>
-      <guid isPermaLink="false">WhiteBr1ck/agy-powertools</guid>
     </item>
   </channel>
 </rss>

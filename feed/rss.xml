@@ -5,8 +5,92 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:51:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:37:14 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>synthient/public-research</title>
+      <link>https://github.com/synthient/public-research</link>
+      <description>Open source research and talks on threat intelligence, fingerprinting, and fraud detection.</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">synthient/public-research</guid>
+    </item>
+    <item>
+      <title>VoltAgent/awesome-design-md</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <description>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">VoltAgent/awesome-design-md</guid>
+    </item>
+    <item>
+      <title>RinDig/icm-architect</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <description>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">RinDig/icm-architect</guid>
+    </item>
+    <item>
+      <title>Ray-lea/Argus</title>
+      <link>https://github.com/Ray-lea/Argus</link>
+      <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">Ray-lea/Argus</guid>
+    </item>
+    <item>
+      <title>readmet3xt-lab/foxhound</title>
+      <link>https://github.com/readmet3xt-lab/foxhound</link>
+      <description>A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console&apos;s memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">readmet3xt-lab/foxhound</guid>
+    </item>
+    <item>
+      <title>andrewyng/openworker</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <description>(no description)</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">andrewyng/openworker</guid>
+    </item>
+    <item>
+      <title>dickwu/apple-design-skill</title>
+      <link>https://github.com/dickwu/apple-design-skill</link>
+      <description>Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">dickwu/apple-design-skill</guid>
+    </item>
+    <item>
+      <title>lobomfz/VIctory-xmem</title>
+      <link>https://github.com/lobomfz/VIctory-xmem</link>
+      <description>(no description)</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">lobomfz/VIctory-xmem</guid>
+    </item>
+    <item>
+      <title>beautifulrem/tdl-next</title>
+      <link>https://github.com/beautifulrem/tdl-next</link>
+      <description>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">beautifulrem/tdl-next</guid>
+    </item>
+    <item>
+      <title>Infisical/infisical</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <description>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">Infisical/infisical</guid>
+    </item>
+    <item>
+      <title>Nwflower/Reims-Go</title>
+      <link>https://github.com/Nwflower/Reims-Go</link>
+      <description>Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">Nwflower/Reims-Go</guid>
+    </item>
+    <item>
+      <title>lukasz-madon/awesome-remote-job</title>
+      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
+      <description>A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python</description>
+      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
+      <guid isPermaLink="false">lukasz-madon/awesome-remote-job</guid>
+    </item>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>

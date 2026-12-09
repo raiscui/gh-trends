@@ -5,8 +5,50 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:37:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:43:33 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <description>The Open Standard for Generative UI</description>
+      <pubDate>Wed, 09 Dec 2026 11:43:33 GMT</pubDate>
+      <guid isPermaLink="false">thesysdev/openui</guid>
+    </item>
+    <item>
+      <title>BitterSecurity/Decepticon</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <description>Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Wed, 09 Dec 2026 11:43:33 GMT</pubDate>
+      <guid isPermaLink="false">BitterSecurity/Decepticon</guid>
+    </item>
+    <item>
+      <title>hindsightai/hindsight</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <description>Hindsight: Agent Memory That Learns</description>
+      <pubDate>Wed, 09 Dec 2026 11:43:33 GMT</pubDate>
+      <guid isPermaLink="false">hindsightai/hindsight</guid>
+    </item>
+    <item>
+      <title>jesdga95/basalt</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <description>Local inference engine optimized for NVIDIA Blackwell</description>
+      <pubDate>Wed, 09 Dec 2026 11:43:33 GMT</pubDate>
+      <guid isPermaLink="false">jesdga95/basalt</guid>
+    </item>
+    <item>
+      <title>AgenticOrgLab/ExecOrchestra</title>
+      <link>https://github.com/AgenticOrgLab/ExecOrchestra</link>
+      <description>Heterogeneous Resource Routing and Orchestration</description>
+      <pubDate>Wed, 09 Dec 2026 11:43:33 GMT</pubDate>
+      <guid isPermaLink="false">AgenticOrgLab/ExecOrchestra</guid>
+    </item>
+    <item>
+      <title>bilalgursen/liquid-glass</title>
+      <link>https://github.com/bilalgursen/liquid-glass</link>
+      <description>Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.</description>
+      <pubDate>Wed, 09 Dec 2026 11:43:33 GMT</pubDate>
+      <guid isPermaLink="false">bilalgursen/liquid-glass</guid>
+    </item>
     <item>
       <title>synthient/public-research</title>
       <link>https://github.com/synthient/public-research</link>
@@ -426,62 +468,6 @@
       <description>用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop&apos;s built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac</description>
       <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
       <guid isPermaLink="false">zheznanohana/nekodrop</guid>
-    </item>
-    <item>
-      <title>BaaRai/ARTEX</title>
-      <link>https://github.com/BaaRai/ARTEX</link>
-      <description>Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">BaaRai/ARTEX</guid>
-    </item>
-    <item>
-      <title>mjmirza/app-store-compliance</title>
-      <link>https://github.com/mjmirza/app-store-compliance</link>
-      <description>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">mjmirza/app-store-compliance</guid>
-    </item>
-    <item>
-      <title>jingyaogong/minimind</title>
-      <link>https://github.com/jingyaogong/minimind</link>
-      <description>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">jingyaogong/minimind</guid>
-    </item>
-    <item>
-      <title>zhouxiaoka/autoclip</title>
-      <link>https://github.com/zhouxiaoka/autoclip</link>
-      <description>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">zhouxiaoka/autoclip</guid>
-    </item>
-    <item>
-      <title>pithings/unkernel</title>
-      <link>https://github.com/pithings/unkernel</link>
-      <description>A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">pithings/unkernel</guid>
-    </item>
-    <item>
-      <title>RMvdesi/obsidian-prism</title>
-      <link>https://github.com/RMvdesi/obsidian-prism</link>
-      <description>Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots &amp; dual-mode thought suite for Antigravity (GPL-3.0)</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">RMvdesi/obsidian-prism</guid>
-    </item>
-    <item>
-      <title>toeverything/AFFiNE</title>
-      <link>https://github.com/toeverything/AFFiNE</link>
-      <description>There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">toeverything/AFFiNE</guid>
-    </item>
-    <item>
-      <title>google-labs-code/stitch-skills</title>
-      <link>https://github.com/google-labs-code/stitch-skills</link>
-      <description>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
-      <pubDate>Mon, 30 Nov 2026 08:44:52 GMT</pubDate>
-      <guid isPermaLink="false">google-labs-code/stitch-skills</guid>
     </item>
   </channel>
 </rss>

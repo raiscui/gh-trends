@@ -5,8 +5,141 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:37:36 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>openai/mcpfs</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <description>MCP Filesystem Tools</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">openai/mcpfs</guid>
+    </item>
+    <item>
+      <title>Lemxy/WinRust</title>
+      <link>https://github.com/Lemxy/WinRust</link>
+      <description>Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">Lemxy/WinRust</guid>
+    </item>
+    <item>
+      <title>noctalia-dev/luciole</title>
+      <link>https://github.com/noctalia-dev/luciole</link>
+      <description>A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">noctalia-dev/luciole</guid>
+    </item>
+    <item>
+      <title>luka0x12/Lyra</title>
+      <link>https://github.com/luka0x12/Lyra</link>
+      <description>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">luka0x12/Lyra</guid>
+    </item>
+    <item>
+      <title>LumineResearch/Lumine2</title>
+      <link>https://github.com/LumineResearch/Lumine2</link>
+      <description>(no description)</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">LumineResearch/Lumine2</guid>
+    </item>
+    <item>
+      <title>AIP-PUB/ACPs-community</title>
+      <link>https://github.com/AIP-PUB/ACPs-community</link>
+      <description>本项目作为智能体互联生态的一部分，由北京邮电大学牵头，依托中国电子技术标准化研究院开发，于2025年发布第一版。</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">AIP-PUB/ACPs-community</guid>
+    </item>
+    <item>
+      <title>Forward-Future/scarlet</title>
+      <link>https://github.com/Forward-Future/scarlet</link>
+      <description>Scarlet is an AI video editor for macOS and Windows.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">Forward-Future/scarlet</guid>
+    </item>
+    <item>
+      <title>sudiptacmd/homedroid</title>
+      <link>https://github.com/sudiptacmd/homedroid</link>
+      <description>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">sudiptacmd/homedroid</guid>
+    </item>
+    <item>
+      <title>wesmar/wsa-next</title>
+      <link>https://github.com/wesmar/wsa-next</link>
+      <description>WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">wesmar/wsa-next</guid>
+    </item>
+    <item>
+      <title>githubnext/projections</title>
+      <link>https://github.com/githubnext/projections</link>
+      <description>Review code changes (without reviewing code)</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">githubnext/projections</guid>
+    </item>
+    <item>
+      <title>sfumato-ai/tela</title>
+      <link>https://github.com/sfumato-ai/tela</link>
+      <description>Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA &amp; decoder-free pi-H3 1.5</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">sfumato-ai/tela</guid>
+    </item>
+    <item>
+      <title>Tencent/WePocketModel</title>
+      <link>https://github.com/Tencent/WePocketModel</link>
+      <description>A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">Tencent/WePocketModel</guid>
+    </item>
+    <item>
+      <title>Dgkncn/g1-acq-plus</title>
+      <link>https://github.com/Dgkncn/g1-acq-plus</link>
+      <description>🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">Dgkncn/g1-acq-plus</guid>
+    </item>
+    <item>
+      <title>Futureppo/fuck_baidunetdisk</title>
+      <link>https://github.com/Futureppo/fuck_baidunetdisk</link>
+      <description>去你妈的限速，百度网盘不限速下载！</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">Futureppo/fuck_baidunetdisk</guid>
+    </item>
+    <item>
+      <title>mofan6/Moect</title>
+      <link>https://github.com/mofan6/Moect</link>
+      <description>Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter &amp; backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件、链接、小程序、引用回复和合并转发；支持 HTML、JSON、JSONL、TXT、CSV、Markdown 导出、批量任务、消息搜索及时间筛选，提供一键安装包。</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">mofan6/Moect</guid>
+    </item>
+    <item>
+      <title>amitshekhariitbhu/forward-deployed-engineer-roadmap</title>
+      <link>https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap</link>
+      <description>Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic.</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">amitshekhariitbhu/forward-deployed-engineer-roadmap</guid>
+    </item>
+    <item>
+      <title>HloongDev/Lumedesktop</title>
+      <link>https://github.com/HloongDev/Lumedesktop</link>
+      <description>Lume Windows 桌面美化客户端源码（AGPL-3.0）</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">HloongDev/Lumedesktop</guid>
+    </item>
+    <item>
+      <title>hokindeng/omni-reason</title>
+      <link>https://github.com/hokindeng/omni-reason</link>
+      <description>Omni-Reason: one video model, 300+ computer vision tasks</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">hokindeng/omni-reason</guid>
+    </item>
+    <item>
+      <title>open-embodied/open-embodied</title>
+      <link>https://github.com/open-embodied/open-embodied</link>
+      <description>open-embodied The open source robot system for embodied time</description>
+      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
+      <guid isPermaLink="false">open-embodied/open-embodied</guid>
+    </item>
     <item>
       <title>thesysdev/openui</title>
       <link>https://github.com/thesysdev/openui</link>
@@ -384,90 +517,6 @@
       <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
       <pubDate>Fri, 04 Dec 2026 01:14:59 GMT</pubDate>
       <guid isPermaLink="false">heygen-com/hyperframes</guid>
-    </item>
-    <item>
-      <title>alesha-pro/llm.asm</title>
-      <link>https://github.com/alesha-pro/llm.asm</link>
-      <description>Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">alesha-pro/llm.asm</guid>
-    </item>
-    <item>
-      <title>garinasset/leak-check</title>
-      <link>https://github.com/garinasset/leak-check</link>
-      <description>厘查 API © 嘉林数据</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">garinasset/leak-check</guid>
-    </item>
-    <item>
-      <title>CloakHQ/CloakBrowser</title>
-      <link>https://github.com/CloakHQ/CloakBrowser</link>
-      <description>Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">CloakHQ/CloakBrowser</guid>
-    </item>
-    <item>
-      <title>opensetlabs/openset-llm</title>
-      <link>https://github.com/opensetlabs/openset-llm</link>
-      <description>Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">opensetlabs/openset-llm</guid>
-    </item>
-    <item>
-      <title>biolend83/tubehaus</title>
-      <link>https://github.com/biolend83/tubehaus</link>
-      <description>A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">biolend83/tubehaus</guid>
-    </item>
-    <item>
-      <title>n0de-sudo/Perfect-Rules</title>
-      <link>https://github.com/n0de-sudo/Perfect-Rules</link>
-      <description>V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">n0de-sudo/Perfect-Rules</guid>
-    </item>
-    <item>
-      <title>fengyiqicoder/awesome-fable-5.2</title>
-      <link>https://github.com/fengyiqicoder/awesome-fable-5.2</link>
-      <description>Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 277 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">fengyiqicoder/awesome-fable-5.2</guid>
-    </item>
-    <item>
-      <title>whitecircle/halo</title>
-      <link>https://github.com/whitecircle/halo</link>
-      <description>Halo is an open-source framework built by White Circle for training large language and multimodal models</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">whitecircle/halo</guid>
-    </item>
-    <item>
-      <title>tailscale/tailcat</title>
-      <link>https://github.com/tailscale/tailcat</link>
-      <description>like netcat, but over Tailscale&apos;s data plane, without Tailscale&apos;s control plane</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">tailscale/tailcat</guid>
-    </item>
-    <item>
-      <title>k2-fsa/OmniVoice</title>
-      <link>https://github.com/k2-fsa/OmniVoice</link>
-      <description>High-Quality Voice Cloning TTS for 600+ Languages</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">k2-fsa/OmniVoice</guid>
-    </item>
-    <item>
-      <title>CSJianYang/Industrial-Coder</title>
-      <link>https://github.com/CSJianYang/Industrial-Coder</link>
-      <description>(no description)</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">CSJianYang/Industrial-Coder</guid>
-    </item>
-    <item>
-      <title>zheznanohana/nekodrop</title>
-      <link>https://github.com/zheznanohana/nekodrop</link>
-      <description>用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop&apos;s built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac</description>
-      <pubDate>Wed, 02 Dec 2026 21:44:56 GMT</pubDate>
-      <guid isPermaLink="false">zheznanohana/nekodrop</guid>
     </item>
   </channel>
 </rss>

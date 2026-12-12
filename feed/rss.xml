@@ -5,8 +5,85 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:25:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:56:30 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>larpcity/larp</title>
+      <link>https://github.com/larpcity/larp</link>
+      <description>LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">larpcity/larp</guid>
+    </item>
+    <item>
+      <title>ethanplusai/sellbird</title>
+      <link>https://github.com/ethanplusai/sellbird</link>
+      <description>Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">ethanplusai/sellbird</guid>
+    </item>
+    <item>
+      <title>baidu/Unlimited-SVG</title>
+      <link>https://github.com/baidu/Unlimited-SVG</link>
+      <description>Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">baidu/Unlimited-SVG</guid>
+    </item>
+    <item>
+      <title>concord-net/FlClash</title>
+      <link>https://github.com/concord-net/FlClash</link>
+      <description>A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">concord-net/FlClash</guid>
+    </item>
+    <item>
+      <title>xikhar/papercraft</title>
+      <link>https://github.com/xikhar/papercraft</link>
+      <description>Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">xikhar/papercraft</guid>
+    </item>
+    <item>
+      <title>awarexone/AXguard</title>
+      <link>https://github.com/awarexone/AXguard</link>
+      <description>Open-source AI security tool to scan and fix vulnerabilities in your vibe-coded projects before you ship. AXguard by AwareXone.</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">awarexone/AXguard</guid>
+    </item>
+    <item>
+      <title>grape-dev/grape</title>
+      <link>https://github.com/grape-dev/grape</link>
+      <description>AI Native DevOps —— Turn Any Git Project into an AI-Driven Development Workflow with One Click</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">grape-dev/grape</guid>
+    </item>
+    <item>
+      <title>vercel-labs/tui</title>
+      <link>https://github.com/vercel-labs/tui</link>
+      <description>Fast terminal apps in TypeScript, compiled to native</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">vercel-labs/tui</guid>
+    </item>
+    <item>
+      <title>simplexai-labs/PolyStrata</title>
+      <link>https://github.com/simplexai-labs/PolyStrata</link>
+      <description>Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata&apos;s engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">simplexai-labs/PolyStrata</guid>
+    </item>
+    <item>
+      <title>memorax-ai/ScriptMem</title>
+      <link>https://github.com/memorax-ai/ScriptMem</link>
+      <description>(no description)</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">memorax-ai/ScriptMem</guid>
+    </item>
+    <item>
+      <title>xuliang2024/minitv</title>
+      <link>https://github.com/xuliang2024/minitv</link>
+      <description>开源的竖屏微短剧分发平台：短剧系统 / 短剧分销 / 短剧源码全开放，面向短剧出海。Open-source vertical micro-drama distribution platform (drama CMS + H5 + App). 同时提供短剧出海全链路服务：收款通道 / 短剧制作 / 系统定制 / 广告投放，欢迎咨询。</description>
+      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
+      <guid isPermaLink="false">xuliang2024/minitv</guid>
+    </item>
     <item>
       <title>xikhar/pixelcore</title>
       <link>https://github.com/xikhar/pixelcore</link>
@@ -94,7 +171,7 @@
     <item>
       <title>CodingFeng101/CanvasAnvil</title>
       <link>https://github.com/CodingFeng101/CanvasAnvil</link>
-      <description>CanvasAnvil is an open source AI diagram maker and flowchart generator - an infinite-canvas diagram editor and self-hosted drawio alternative that writes editable .drawio files. Text to diagram, then fix nodes, layout and labels in place. Also AI presentations, interior design CAD/BOM, posters and infographics. </description>
+      <description>CanvasAnvil is an open source AI diagram maker and flowchart generator - an infinite-canvas diagram editor and self-hosted drawio alternative that writes editable .drawio files. Text to diagram, then fix nodes, layout and labels in place. Also AI presentations, interior design CAD/BOM, posters and infographics.</description>
       <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
       <guid isPermaLink="false">CodingFeng101/CanvasAnvil</guid>
     </item>
@@ -115,7 +192,7 @@
     <item>
       <title>sdli1995/dlssg_for_sm86</title>
       <link>https://github.com/sdli1995/dlssg_for_sm86</link>
-      <description>Here is a dlssg for RTX30 Series GPU </description>
+      <description>Here is a dlssg for RTX30 Series GPU</description>
       <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
       <guid isPermaLink="false">sdli1995/dlssg_for_sm86</guid>
     </item>
@@ -440,132 +517,6 @@
       <description>programmatic video rendering framework that is actually fast</description>
       <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
       <guid isPermaLink="false">dmtrKovalenko/fframes</guid>
-    </item>
-    <item>
-      <title>Reukix/Reloc</title>
-      <link>https://github.com/Reukix/Reloc</link>
-      <description>iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">Reukix/Reloc</guid>
-    </item>
-    <item>
-      <title>VUILabsAI/Luna-Translator</title>
-      <link>https://github.com/VUILabsAI/Luna-Translator</link>
-      <description>Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">VUILabsAI/Luna-Translator</guid>
-    </item>
-    <item>
-      <title>DeadInternetStudios/100x-engineer-skill</title>
-      <link>https://github.com/DeadInternetStudios/100x-engineer-skill</link>
-      <description>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">DeadInternetStudios/100x-engineer-skill</guid>
-    </item>
-    <item>
-      <title>anomalyco/opencode-rune</title>
-      <link>https://github.com/anomalyco/opencode-rune</link>
-      <description>OpenCode (Rune) desktop client and embeddable Rune session crates</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">anomalyco/opencode-rune</guid>
-    </item>
-    <item>
-      <title>clipy-recorder/clipy</title>
-      <link>https://github.com/clipy-recorder/clipy</link>
-      <description>The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">clipy-recorder/clipy</guid>
-    </item>
-    <item>
-      <title>KevRojo/Dulus</title>
-      <link>https://github.com/KevRojo/Dulus</link>
-      <description>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">KevRojo/Dulus</guid>
-    </item>
-    <item>
-      <title>twobirdsfly/Hentai-Park</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <description>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">twobirdsfly/Hentai-Park</guid>
-    </item>
-    <item>
-      <title>sol1560/Captae</title>
-      <link>https://github.com/sol1560/Captae</link>
-      <description>Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">sol1560/Captae</guid>
-    </item>
-    <item>
-      <title>nihui/h3-ncnn-vulkan</title>
-      <link>https://github.com/nihui/h3-ncnn-vulkan</link>
-      <description>ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">nihui/h3-ncnn-vulkan</guid>
-    </item>
-    <item>
-      <title>Mashiro0619/PerPay</title>
-      <link>https://github.com/Mashiro0619/PerPay</link>
-      <description>免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">Mashiro0619/PerPay</guid>
-    </item>
-    <item>
-      <title>isaac-btw/AmericasLauncher</title>
-      <link>https://github.com/isaac-btw/AmericasLauncher</link>
-      <description>A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">isaac-btw/AmericasLauncher</guid>
-    </item>
-    <item>
-      <title>ZiZc3/VI-Patch</title>
-      <link>https://github.com/ZiZc3/VI-Patch</link>
-      <description>VI patches for PS5</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">ZiZc3/VI-Patch</guid>
-    </item>
-    <item>
-      <title>NdoleStudio/httpsms</title>
-      <link>https://github.com/NdoleStudio/httpsms</link>
-      <description>Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">NdoleStudio/httpsms</guid>
-    </item>
-    <item>
-      <title>dwmkerr/hacker-laws</title>
-      <link>https://github.com/dwmkerr/hacker-laws</link>
-      <description>🧠 Laws, Theories, Principles and Patterns for developers and technologists.</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">dwmkerr/hacker-laws</guid>
-    </item>
-    <item>
-      <title>margbug01/MyDouyin</title>
-      <link>https://github.com/margbug01/MyDouyin</link>
-      <description>开源原生抖音桌面客户端 &amp; 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin &amp; Hongguo Short Drama desktop client</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">margbug01/MyDouyin</guid>
-    </item>
-    <item>
-      <title>Dpro-at/Girru</title>
-      <link>https://github.com/Dpro-at/Girru</link>
-      <description>Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">Dpro-at/Girru</guid>
-    </item>
-    <item>
-      <title>DEEIX-AI/Winc</title>
-      <link>https://github.com/DEEIX-AI/Winc</link>
-      <description>Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">DEEIX-AI/Winc</guid>
-    </item>
-    <item>
-      <title>0kzh/glisse</title>
-      <link>https://github.com/0kzh/glisse</link>
-      <description>iOS 26 Liquid Glass for the web</description>
-      <pubDate>Sat, 05 Dec 2026 08:04:26 GMT</pubDate>
-      <guid isPermaLink="false">0kzh/glisse</guid>
     </item>
   </channel>
 </rss>

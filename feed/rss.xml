@@ -5,8 +5,85 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:56:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:38:15 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>HKUDS/Game-Anything</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <description>Game-Anything: Play Games. Learn Anything</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">HKUDS/Game-Anything</guid>
+    </item>
+    <item>
+      <title>VUILabsAI/Luna-Translator</title>
+      <link>https://github.com/VUILabsAI/Luna-Translator</link>
+      <description>The world&apos;s fastest real-time speech-to-speech simultaneous interpreting product &amp; open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS &amp; Android (Luna API, OpenAI Realtime, Gemini Live).</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">VUILabsAI/Luna-Translator</guid>
+    </item>
+    <item>
+      <title>koala73/worldmonitor</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <description>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">koala73/worldmonitor</guid>
+    </item>
+    <item>
+      <title>Clash-Projects/LastWave-Native</title>
+      <link>https://github.com/Clash-Projects/LastWave-Native</link>
+      <description>Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons &amp; advanced audiophile features.</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">Clash-Projects/LastWave-Native</guid>
+    </item>
+    <item>
+      <title>atomsprout/vphone-windows</title>
+      <link>https://github.com/atomsprout/vphone-windows</link>
+      <description>Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">atomsprout/vphone-windows</guid>
+    </item>
+    <item>
+      <title>zhojyu/nedo</title>
+      <link>https://github.com/zhojyu/nedo</link>
+      <description>Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">zhojyu/nedo</guid>
+    </item>
+    <item>
+      <title>BilibiliSponsorBlock/plugin</title>
+      <link>https://github.com/BilibiliSponsorBlock/plugin</link>
+      <description>我将如闪电般空降！</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">BilibiliSponsorBlock/plugin</guid>
+    </item>
+    <item>
+      <title>MoyerZhang-Claude/link-downloader</title>
+      <link>https://github.com/MoyerZhang-Claude/link-downloader</link>
+      <description>链接解析下载器：视频和网盘链接解析下载，电脑版 + 安卓版（Python / Go）</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">MoyerZhang-Claude/link-downloader</guid>
+    </item>
+    <item>
+      <title>LingCore/WinShun</title>
+      <link>https://github.com/LingCore/WinShun</link>
+      <description>Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">LingCore/WinShun</guid>
+    </item>
+    <item>
+      <title>google-deepmind/formal-papers</title>
+      <link>https://github.com/google-deepmind/formal-papers</link>
+      <description>Open collection of machine-checked mathematical and computer science formalizations in Lean 4</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">google-deepmind/formal-papers</guid>
+    </item>
+    <item>
+      <title>Vendicated/DiscordPhoenixPatcher</title>
+      <link>https://github.com/Vendicated/DiscordPhoenixPatcher</link>
+      <description>Downloads and unlocks official Discord Phoenix builds on Desktop and Android</description>
+      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
+      <guid isPermaLink="false">Vendicated/DiscordPhoenixPatcher</guid>
+    </item>
     <item>
       <title>larpcity/larp</title>
       <link>https://github.com/larpcity/larp</link>
@@ -468,55 +545,6 @@
       <description>A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python</description>
       <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
       <guid isPermaLink="false">lukasz-madon/awesome-remote-job</guid>
-    </item>
-    <item>
-      <title>elementalsouls/Claude-BugHunter</title>
-      <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <description>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
-      <guid isPermaLink="false">elementalsouls/Claude-BugHunter</guid>
-    </item>
-    <item>
-      <title>kunkundi/crossdesk</title>
-      <link>https://github.com/kunkundi/crossdesk</link>
-      <description>A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
-      <guid isPermaLink="false">kunkundi/crossdesk</guid>
-    </item>
-    <item>
-      <title>havenicec/google-qr-sms-helper</title>
-      <link>https://github.com/havenicec/google-qr-sms-helper</link>
-      <description>Chrome Extension (MV3) to switch Google&apos;s mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile &amp; [3,null,4] RPC fallback.</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
-      <guid isPermaLink="false">havenicec/google-qr-sms-helper</guid>
-    </item>
-    <item>
-      <title>gelenmedya/rustyfiles</title>
-      <link>https://github.com/gelenmedya/rustyfiles</link>
-      <description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
-      <guid isPermaLink="false">gelenmedya/rustyfiles</guid>
-    </item>
-    <item>
-      <title>Koimsurai/Arke</title>
-      <link>https://github.com/Koimsurai/Arke</link>
-      <description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
-      <guid isPermaLink="false">Koimsurai/Arke</guid>
-    </item>
-    <item>
-      <title>INK-Q/agy-fast</title>
-      <link>https://github.com/INK-Q/agy-fast</link>
-      <description>Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
-      <guid isPermaLink="false">INK-Q/agy-fast</guid>
-    </item>
-    <item>
-      <title>dmtrKovalenko/fframes</title>
-      <link>https://github.com/dmtrKovalenko/fframes</link>
-      <description>programmatic video rendering framework that is actually fast</description>
-      <pubDate>Sun, 06 Dec 2026 07:51:15 GMT</pubDate>
-      <guid isPermaLink="false">dmtrKovalenko/fframes</guid>
     </item>
   </channel>
 </rss>

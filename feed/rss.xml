@@ -5,8 +5,99 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:38:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:33:11 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>gary23w/f-ck_data_brokers</title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <description>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">gary23w/f-ck_data_brokers</guid>
+    </item>
+    <item>
+      <title>LewisOrton/tailremote</title>
+      <link>https://github.com/LewisOrton/tailremote</link>
+      <description>0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">LewisOrton/tailremote</guid>
+    </item>
+    <item>
+      <title>sai2fast/zword</title>
+      <link>https://github.com/sai2fast/zword</link>
+      <description>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">sai2fast/zword</guid>
+    </item>
+    <item>
+      <title>MiniMax-AI/MFlashKV</title>
+      <link>https://github.com/MiniMax-AI/MFlashKV</link>
+      <description>(no description)</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">MiniMax-AI/MFlashKV</guid>
+    </item>
+    <item>
+      <title>NVlabs/nanolize</title>
+      <link>https://github.com/NVlabs/nanolize</link>
+      <description>Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">NVlabs/nanolize</guid>
+    </item>
+    <item>
+      <title>abhinavxd/libredesk</title>
+      <link>https://github.com/abhinavxd/libredesk</link>
+      <description>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">abhinavxd/libredesk</guid>
+    </item>
+    <item>
+      <title>freedns-my/freedns</title>
+      <link>https://github.com/freedns-my/freedns</link>
+      <description>Free second-level domain registry - plain PHP 8.2 + MySQL</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">freedns-my/freedns</guid>
+    </item>
+    <item>
+      <title>Aditya1404Sal/wasmdroid</title>
+      <link>https://github.com/Aditya1404Sal/wasmdroid</link>
+      <description>📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">Aditya1404Sal/wasmdroid</guid>
+    </item>
+    <item>
+      <title>alpersamur3/asoft-ios-android</title>
+      <link>https://github.com/alpersamur3/asoft-ios-android</link>
+      <description>iOS in an Android app, Thats it :)</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">alpersamur3/asoft-ios-android</guid>
+    </item>
+    <item>
+      <title>tarpetos/mimvox</title>
+      <link>https://github.com/tarpetos/mimvox</link>
+      <description>Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">tarpetos/mimvox</guid>
+    </item>
+    <item>
+      <title>liebridunin1973/meshmuse</title>
+      <link>https://github.com/liebridunin1973/meshmuse</link>
+      <description>AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">liebridunin1973/meshmuse</guid>
+    </item>
+    <item>
+      <title>aporiafox/AI-Xue</title>
+      <link>https://github.com/aporiafox/AI-Xue</link>
+      <description>Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes &amp; scripts MIT.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">aporiafox/AI-Xue</guid>
+    </item>
+    <item>
+      <title>ArnasDon/wacrm</title>
+      <link>https://github.com/ArnasDon/wacrm</link>
+      <description>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
+      <guid isPermaLink="false">ArnasDon/wacrm</guid>
+    </item>
     <item>
       <title>HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
@@ -461,90 +552,6 @@
       <description>Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.</description>
       <pubDate>Wed, 09 Dec 2026 11:43:33 GMT</pubDate>
       <guid isPermaLink="false">bilalgursen/liquid-glass</guid>
-    </item>
-    <item>
-      <title>synthient/public-research</title>
-      <link>https://github.com/synthient/public-research</link>
-      <description>Open source research and talks on threat intelligence, fingerprinting, and fraud detection.</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">synthient/public-research</guid>
-    </item>
-    <item>
-      <title>VoltAgent/awesome-design-md</title>
-      <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <description>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">VoltAgent/awesome-design-md</guid>
-    </item>
-    <item>
-      <title>RinDig/icm-architect</title>
-      <link>https://github.com/RinDig/icm-architect</link>
-      <description>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">RinDig/icm-architect</guid>
-    </item>
-    <item>
-      <title>Ray-lea/Argus</title>
-      <link>https://github.com/Ray-lea/Argus</link>
-      <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">Ray-lea/Argus</guid>
-    </item>
-    <item>
-      <title>readmet3xt-lab/foxhound</title>
-      <link>https://github.com/readmet3xt-lab/foxhound</link>
-      <description>A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console&apos;s memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">readmet3xt-lab/foxhound</guid>
-    </item>
-    <item>
-      <title>andrewyng/openworker</title>
-      <link>https://github.com/andrewyng/openworker</link>
-      <description>(no description)</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">andrewyng/openworker</guid>
-    </item>
-    <item>
-      <title>dickwu/apple-design-skill</title>
-      <link>https://github.com/dickwu/apple-design-skill</link>
-      <description>Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">dickwu/apple-design-skill</guid>
-    </item>
-    <item>
-      <title>lobomfz/VIctory-xmem</title>
-      <link>https://github.com/lobomfz/VIctory-xmem</link>
-      <description>(no description)</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">lobomfz/VIctory-xmem</guid>
-    </item>
-    <item>
-      <title>beautifulrem/tdl-next</title>
-      <link>https://github.com/beautifulrem/tdl-next</link>
-      <description>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">beautifulrem/tdl-next</guid>
-    </item>
-    <item>
-      <title>Infisical/infisical</title>
-      <link>https://github.com/Infisical/infisical</link>
-      <description>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">Infisical/infisical</guid>
-    </item>
-    <item>
-      <title>Nwflower/Reims-Go</title>
-      <link>https://github.com/Nwflower/Reims-Go</link>
-      <description>Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">Nwflower/Reims-Go</guid>
-    </item>
-    <item>
-      <title>lukasz-madon/awesome-remote-job</title>
-      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
-      <description>A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python</description>
-      <pubDate>Mon, 07 Dec 2026 08:37:14 GMT</pubDate>
-      <guid isPermaLink="false">lukasz-madon/awesome-remote-job</guid>
     </item>
   </channel>
 </rss>

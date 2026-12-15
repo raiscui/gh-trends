@@ -5,8 +5,92 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:33:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:40:43 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>google/anneal</title>
+      <link>https://github.com/google/anneal</link>
+      <description>Formal verification for Rust programs in Lean 4</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">google/anneal</guid>
+    </item>
+    <item>
+      <title>Covex-Code/covex-neuron</title>
+      <link>https://github.com/Covex-Code/covex-neuron</link>
+      <description>Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">Covex-Code/covex-neuron</guid>
+    </item>
+    <item>
+      <title>Ikaleio/dubias</title>
+      <link>https://github.com/Ikaleio/dubias</link>
+      <description>Model fingerprint detection with a shared Web and Bun CLI reference bank</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">Ikaleio/dubias</guid>
+    </item>
+    <item>
+      <title>mikutyan4/P-Accept</title>
+      <link>https://github.com/mikutyan4/P-Accept</link>
+      <description>Calibrated paper acceptance probability &amp; positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">mikutyan4/P-Accept</guid>
+    </item>
+    <item>
+      <title>JoasASantos/Offensive-Security-AI-Models</title>
+      <link>https://github.com/JoasASantos/Offensive-Security-AI-Models</link>
+      <description>Uncensored AI models or those fine-tuned for cybersecurity tasks.</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">JoasASantos/Offensive-Security-AI-Models</guid>
+    </item>
+    <item>
+      <title>ryanbr/noop</title>
+      <link>https://github.com/ryanbr/noop</link>
+      <description>Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription.</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">ryanbr/noop</guid>
+    </item>
+    <item>
+      <title>codeWithNitish01/OpenUltron</title>
+      <link>https://github.com/codeWithNitish01/OpenUltron</link>
+      <description>Your own voice AI assistant (&quot;Ultron&quot;) for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford&apos;s OpenJarvis.</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">codeWithNitish01/OpenUltron</guid>
+    </item>
+    <item>
+      <title>LinkPass888/AirBeep</title>
+      <link>https://github.com/LinkPass888/AirBeep</link>
+      <description>Custom recording beep</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">LinkPass888/AirBeep</guid>
+    </item>
+    <item>
+      <title>yzddmr6/onepluspad-2pro-macos</title>
+      <link>https://github.com/yzddmr6/onepluspad-2pro-macos</link>
+      <description>在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">yzddmr6/onepluspad-2pro-macos</guid>
+    </item>
+    <item>
+      <title>Helldez/BigMoeOnEdge</title>
+      <link>https://github.com/Helldez/BigMoeOnEdge</link>
+      <description>Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">Helldez/BigMoeOnEdge</guid>
+    </item>
+    <item>
+      <title>sfumato-ai/seppia</title>
+      <link>https://github.com/sfumato-ai/seppia</link>
+      <description>Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B &amp; Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">sfumato-ai/seppia</guid>
+    </item>
+    <item>
+      <title>infinitary-labs/infinitary-apps</title>
+      <link>https://github.com/infinitary-labs/infinitary-apps</link>
+      <description>Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.</description>
+      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
+      <guid isPermaLink="false">infinitary-labs/infinitary-apps</guid>
+    </item>
     <item>
       <title>gary23w/f-ck_data_brokers</title>
       <link>https://github.com/gary23w/f-ck_data_brokers</link>

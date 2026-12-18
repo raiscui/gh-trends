@@ -5,8 +5,92 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:09:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:39:42 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>wrong-nebula/sculta</title>
+      <link>https://github.com/wrong-nebula/sculta</link>
+      <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">wrong-nebula/sculta</guid>
+    </item>
+    <item>
+      <title>gelenmedya/rustyfiles</title>
+      <link>https://github.com/gelenmedya/rustyfiles</link>
+      <description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">gelenmedya/rustyfiles</guid>
+    </item>
+    <item>
+      <title>Koimsurai/Arke</title>
+      <link>https://github.com/Koimsurai/Arke</link>
+      <description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">Koimsurai/Arke</guid>
+    </item>
+    <item>
+      <title>mksglu/context-mode</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <description>Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">mksglu/context-mode</guid>
+    </item>
+    <item>
+      <title>magnitudedev/magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">magnitudedev/magnitude</guid>
+    </item>
+    <item>
+      <title>anshpay/simbox</title>
+      <link>https://github.com/anshpay/simbox</link>
+      <description>Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">anshpay/simbox</guid>
+    </item>
+    <item>
+      <title>RitOnchain/awesome-free-ai-apis</title>
+      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
+      <description>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">RitOnchain/awesome-free-ai-apis</guid>
+    </item>
+    <item>
+      <title>langbot-app/LangBot</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">langbot-app/LangBot</guid>
+    </item>
+    <item>
+      <title>KeygraphHQ/shannon</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <description>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">KeygraphHQ/shannon</guid>
+    </item>
+    <item>
+      <title>usemoss/moss</title>
+      <link>https://github.com/usemoss/moss</link>
+      <description>Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">usemoss/moss</guid>
+    </item>
+    <item>
+      <title>Rover1218/PixelPerch</title>
+      <link>https://github.com/Rover1218/PixelPerch</link>
+      <description>A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">Rover1218/PixelPerch</guid>
+    </item>
+    <item>
+      <title>ossu/computer-science</title>
+      <link>https://github.com/ossu/computer-science</link>
+      <description>🎓 Path to a free self-taught education in Computer Science!</description>
+      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
+      <guid isPermaLink="false">ossu/computer-science</guid>
+    </item>
     <item>
       <title>twobirdsfly/Hentai-Park</title>
       <link>https://github.com/twobirdsfly/Hentai-Park</link>
@@ -657,139 +741,6 @@
       <description>Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.</description>
       <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
       <guid isPermaLink="false">VRonGitHub/RustCord</guid>
-    </item>
-    <item>
-      <title>openai/mcpfs</title>
-      <link>https://github.com/openai/mcpfs</link>
-      <description>MCP Filesystem Tools</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">openai/mcpfs</guid>
-    </item>
-    <item>
-      <title>Lemxy/WinRust</title>
-      <link>https://github.com/Lemxy/WinRust</link>
-      <description>Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">Lemxy/WinRust</guid>
-    </item>
-    <item>
-      <title>noctalia-dev/luciole</title>
-      <link>https://github.com/noctalia-dev/luciole</link>
-      <description>A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">noctalia-dev/luciole</guid>
-    </item>
-    <item>
-      <title>luka0x12/Lyra</title>
-      <link>https://github.com/luka0x12/Lyra</link>
-      <description>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">luka0x12/Lyra</guid>
-    </item>
-    <item>
-      <title>LumineResearch/Lumine2</title>
-      <link>https://github.com/LumineResearch/Lumine2</link>
-      <description>(no description)</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">LumineResearch/Lumine2</guid>
-    </item>
-    <item>
-      <title>AIP-PUB/ACPs-community</title>
-      <link>https://github.com/AIP-PUB/ACPs-community</link>
-      <description>本项目作为智能体互联生态的一部分，由北京邮电大学牵头，依托中国电子技术标准化研究院开发，于2025年发布第一版。</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">AIP-PUB/ACPs-community</guid>
-    </item>
-    <item>
-      <title>Forward-Future/scarlet</title>
-      <link>https://github.com/Forward-Future/scarlet</link>
-      <description>Scarlet is an AI video editor for macOS and Windows.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">Forward-Future/scarlet</guid>
-    </item>
-    <item>
-      <title>sudiptacmd/homedroid</title>
-      <link>https://github.com/sudiptacmd/homedroid</link>
-      <description>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">sudiptacmd/homedroid</guid>
-    </item>
-    <item>
-      <title>wesmar/wsa-next</title>
-      <link>https://github.com/wesmar/wsa-next</link>
-      <description>WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">wesmar/wsa-next</guid>
-    </item>
-    <item>
-      <title>githubnext/projections</title>
-      <link>https://github.com/githubnext/projections</link>
-      <description>Review code changes (without reviewing code)</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">githubnext/projections</guid>
-    </item>
-    <item>
-      <title>sfumato-ai/tela</title>
-      <link>https://github.com/sfumato-ai/tela</link>
-      <description>Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA &amp; decoder-free pi-H3 1.5</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">sfumato-ai/tela</guid>
-    </item>
-    <item>
-      <title>Tencent/WePocketModel</title>
-      <link>https://github.com/Tencent/WePocketModel</link>
-      <description>A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">Tencent/WePocketModel</guid>
-    </item>
-    <item>
-      <title>Dgkncn/g1-acq-plus</title>
-      <link>https://github.com/Dgkncn/g1-acq-plus</link>
-      <description>🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">Dgkncn/g1-acq-plus</guid>
-    </item>
-    <item>
-      <title>Futureppo/fuck_baidunetdisk</title>
-      <link>https://github.com/Futureppo/fuck_baidunetdisk</link>
-      <description>去你妈的限速，百度网盘不限速下载！</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">Futureppo/fuck_baidunetdisk</guid>
-    </item>
-    <item>
-      <title>mofan6/Moect</title>
-      <link>https://github.com/mofan6/Moect</link>
-      <description>Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter &amp; backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件、链接、小程序、引用回复和合并转发；支持 HTML、JSON、JSONL、TXT、CSV、Markdown 导出、批量任务、消息搜索及时间筛选，提供一键安装包。</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">mofan6/Moect</guid>
-    </item>
-    <item>
-      <title>amitshekhariitbhu/forward-deployed-engineer-roadmap</title>
-      <link>https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap</link>
-      <description>Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic.</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">amitshekhariitbhu/forward-deployed-engineer-roadmap</guid>
-    </item>
-    <item>
-      <title>HloongDev/Lumedesktop</title>
-      <link>https://github.com/HloongDev/Lumedesktop</link>
-      <description>Lume Windows 桌面美化客户端源码（AGPL-3.0）</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">HloongDev/Lumedesktop</guid>
-    </item>
-    <item>
-      <title>hokindeng/omni-reason</title>
-      <link>https://github.com/hokindeng/omni-reason</link>
-      <description>Omni-Reason: one video model, 300+ computer vision tasks</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">hokindeng/omni-reason</guid>
-    </item>
-    <item>
-      <title>open-embodied/open-embodied</title>
-      <link>https://github.com/open-embodied/open-embodied</link>
-      <description>open-embodied The open source robot system for embodied time</description>
-      <pubDate>Thu, 10 Dec 2026 14:37:36 GMT</pubDate>
-      <guid isPermaLink="false">open-embodied/open-embodied</guid>
     </item>
   </channel>
 </rss>

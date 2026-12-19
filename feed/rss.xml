@@ -5,8 +5,57 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:39:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:29:48 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>anthropics/rattle</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <description>(no description)</description>
+      <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
+      <guid isPermaLink="false">anthropics/rattle</guid>
+    </item>
+    <item>
+      <title>ACE-Music/ACE-Music-V1-Flash</title>
+      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
+      <description>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</description>
+      <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
+      <guid isPermaLink="false">ACE-Music/ACE-Music-V1-Flash</guid>
+    </item>
+    <item>
+      <title>PopostAI/popost</title>
+      <link>https://github.com/PopostAI/popost</link>
+      <description>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.</description>
+      <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
+      <guid isPermaLink="false">PopostAI/popost</guid>
+    </item>
+    <item>
+      <title>Leonxlnx/cinetic</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <description>Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
+      <guid isPermaLink="false">Leonxlnx/cinetic</guid>
+    </item>
+    <item>
+      <title>petergpt/cpp-3d-styles</title>
+      <link>https://github.com/petergpt/cpp-3d-styles</link>
+      <description>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.</description>
+      <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
+      <guid isPermaLink="false">petergpt/cpp-3d-styles</guid>
+    </item>
+    <item>
+      <title>DEEIX-AI/Winc</title>
+      <link>https://github.com/DEEIX-AI/Winc</link>
+      <description>winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.</description>
+      <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
+      <guid isPermaLink="false">DEEIX-AI/Winc</guid>
+    </item>
+    <item>
+      <title>openhackai/OpenHack</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <description>The #1 Open Source Pentest Harness</description>
+      <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
+      <guid isPermaLink="false">openhackai/OpenHack</guid>
+    </item>
     <item>
       <title>wrong-nebula/sculta</title>
       <link>https://github.com/wrong-nebula/sculta</link>
@@ -615,132 +664,6 @@
       <description>开源的竖屏微短剧分发平台：短剧系统 / 短剧分销 / 短剧源码全开放，面向短剧出海。Open-source vertical micro-drama distribution platform (drama CMS + H5 + App). 同时提供短剧出海全链路服务：收款通道 / 短剧制作 / 系统定制 / 广告投放，欢迎咨询。</description>
       <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
       <guid isPermaLink="false">xuliang2024/minitv</guid>
-    </item>
-    <item>
-      <title>xikhar/pixelcore</title>
-      <link>https://github.com/xikhar/pixelcore</link>
-      <description>An Agent Skill for making pixel art games and animations</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">xikhar/pixelcore</guid>
-    </item>
-    <item>
-      <title>google-gemini/demolab</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">google-gemini/demolab</guid>
-    </item>
-    <item>
-      <title>onekb/OpenUU</title>
-      <link>https://github.com/onekb/OpenUU</link>
-      <description>(no description)</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">onekb/OpenUU</guid>
-    </item>
-    <item>
-      <title>beautifulrem/forge-neo-remi</title>
-      <link>https://github.com/beautifulrem/forge-neo-remi</link>
-      <description>A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">beautifulrem/forge-neo-remi</guid>
-    </item>
-    <item>
-      <title>MiniMax-AI/minimax-code</title>
-      <link>https://github.com/MiniMax-AI/minimax-code</link>
-      <description>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">MiniMax-AI/minimax-code</guid>
-    </item>
-    <item>
-      <title>nvdriver/nvdriver</title>
-      <link>https://github.com/nvdriver/nvdriver</link>
-      <description>(no description)</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">nvdriver/nvdriver</guid>
-    </item>
-    <item>
-      <title>brianlee0113/hire-your-mck</title>
-      <link>https://github.com/brianlee0113/hire-your-mck</link>
-      <description>Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey &amp; Company.</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">brianlee0113/hire-your-mck</guid>
-    </item>
-    <item>
-      <title>DimitriFourny/vibeOS</title>
-      <link>https://github.com/DimitriFourny/vibeOS</link>
-      <description>From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">DimitriFourny/vibeOS</guid>
-    </item>
-    <item>
-      <title>CharlesPikachu/musicdl</title>
-      <link>https://github.com/CharlesPikachu/musicdl</link>
-      <description>Musicdl: A lightweight music downloader written in pure python. (轻量级无损音乐下载器，支持数十个音乐/有声读物平台，例如网易云音乐，QQ音乐，酷狗音乐，酷我音乐，咪咕音乐，千千静听，汽水音乐，Bilibili，街声，喜马拉雅，懒人听书，荔枝FM，蜻蜓FM，JOOX，TIDAL，YouTube，Apple Music，Spotify，Qobuz，SoundCloud等主流音乐平台)</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">CharlesPikachu/musicdl</guid>
-    </item>
-    <item>
-      <title>keklick1337/silent-hill-pc</title>
-      <link>https://github.com/keklick1337/silent-hill-pc</link>
-      <description>A from-scratch engine that plays Silent Hill</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">keklick1337/silent-hill-pc</guid>
-    </item>
-    <item>
-      <title>anthropics/formal-math</title>
-      <link>https://github.com/anthropics/formal-math</link>
-      <description>(no description)</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">anthropics/formal-math</guid>
-    </item>
-    <item>
-      <title>cli117/antigravity-hakimi</title>
-      <link>https://github.com/cli117/antigravity-hakimi</link>
-      <description>macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适配（钥匙串多账号冷切/Finder 右键定位/代码块一键运行/自定义图标与代理）、双源自动升级、模型额度与实时 Token 监控、全量汉化（零改动官方 Antigravity.app）</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">cli117/antigravity-hakimi</guid>
-    </item>
-    <item>
-      <title>CodingFeng101/CanvasAnvil</title>
-      <link>https://github.com/CodingFeng101/CanvasAnvil</link>
-      <description>CanvasAnvil is an open source AI diagram maker and flowchart generator - an infinite-canvas diagram editor and self-hosted drawio alternative that writes editable .drawio files. Text to diagram, then fix nodes, layout and labels in place. Also AI presentations, interior design CAD/BOM, posters and infographics.</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">CodingFeng101/CanvasAnvil</guid>
-    </item>
-    <item>
-      <title>achun1107/xianyu-auto-listing</title>
-      <link>https://github.com/achun1107/xianyu-auto-listing</link>
-      <description>闲鱼自动化上架工具：输一句「城市 明星」自动出图、算标题/分类/规格并发布到闲鱼店铺（Xianyu / Goofish auto listing for proxy-bidding &amp; ticketing）</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">achun1107/xianyu-auto-listing</guid>
-    </item>
-    <item>
-      <title>1276486/ZERO-X-Bypass-Jailbreak</title>
-      <link>https://github.com/1276486/ZERO-X-Bypass-Jailbreak</link>
-      <description>ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">1276486/ZERO-X-Bypass-Jailbreak</guid>
-    </item>
-    <item>
-      <title>sdli1995/dlssg_for_sm86</title>
-      <link>https://github.com/sdli1995/dlssg_for_sm86</link>
-      <description>Here is a dlssg for RTX30 Series GPU</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">sdli1995/dlssg_for_sm86</guid>
-    </item>
-    <item>
-      <title>serhii-londar/open-source-mac-os-apps</title>
-      <link>https://github.com/serhii-londar/open-source-mac-os-apps</link>
-      <description>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">serhii-londar/open-source-mac-os-apps</guid>
-    </item>
-    <item>
-      <title>VRonGitHub/RustCord</title>
-      <link>https://github.com/VRonGitHub/RustCord</link>
-      <description>Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.</description>
-      <pubDate>Fri, 11 Dec 2026 15:25:48 GMT</pubDate>
-      <guid isPermaLink="false">VRonGitHub/RustCord</guid>
     </item>
   </channel>
 </rss>

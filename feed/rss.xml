@@ -5,8 +5,64 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:29:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:20:39 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>the-shop/mitnc</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <description>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">the-shop/mitnc</guid>
+    </item>
+    <item>
+      <title>walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">walidboulanouar/freefall</guid>
+    </item>
+    <item>
+      <title>jonathanmuller/NoModem</title>
+      <link>https://github.com/jonathanmuller/NoModem</link>
+      <description>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">jonathanmuller/NoModem</guid>
+    </item>
+    <item>
+      <title>azakhary/humanoit</title>
+      <link>https://github.com/azakhary/humanoit</link>
+      <description>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">azakhary/humanoit</guid>
+    </item>
+    <item>
+      <title>saadkamal/opensky</title>
+      <link>https://github.com/saadkamal/opensky</link>
+      <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">saadkamal/opensky</guid>
+    </item>
+    <item>
+      <title>lymvista/DeskDive</title>
+      <link>https://github.com/lymvista/DeskDive</link>
+      <description>Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">lymvista/DeskDive</guid>
+    </item>
+    <item>
+      <title>rokartur/rscode</title>
+      <link>https://github.com/rokartur/rscode</link>
+      <description>Visual Studio Code, rebuilt in Rust</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">rokartur/rscode</guid>
+    </item>
+    <item>
+      <title>yikart/AiToEarn</title>
+      <link>https://github.com/yikart/AiToEarn</link>
+      <description>Let&apos;s use AI to Earn!</description>
+      <pubDate>Sun, 20 Dec 2026 05:20:39 GMT</pubDate>
+      <guid isPermaLink="false">yikart/AiToEarn</guid>
+    </item>
     <item>
       <title>anthropics/rattle</title>
       <link>https://github.com/anthropics/rattle</link>
@@ -587,83 +643,6 @@
       <description>Downloads and unlocks official Discord Phoenix builds on Desktop and Android</description>
       <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
       <guid isPermaLink="false">Vendicated/DiscordPhoenixPatcher</guid>
-    </item>
-    <item>
-      <title>larpcity/larp</title>
-      <link>https://github.com/larpcity/larp</link>
-      <description>LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">larpcity/larp</guid>
-    </item>
-    <item>
-      <title>ethanplusai/sellbird</title>
-      <link>https://github.com/ethanplusai/sellbird</link>
-      <description>Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">ethanplusai/sellbird</guid>
-    </item>
-    <item>
-      <title>baidu/Unlimited-SVG</title>
-      <link>https://github.com/baidu/Unlimited-SVG</link>
-      <description>Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">baidu/Unlimited-SVG</guid>
-    </item>
-    <item>
-      <title>concord-net/FlClash</title>
-      <link>https://github.com/concord-net/FlClash</link>
-      <description>A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">concord-net/FlClash</guid>
-    </item>
-    <item>
-      <title>xikhar/papercraft</title>
-      <link>https://github.com/xikhar/papercraft</link>
-      <description>Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">xikhar/papercraft</guid>
-    </item>
-    <item>
-      <title>awarexone/AXguard</title>
-      <link>https://github.com/awarexone/AXguard</link>
-      <description>Open-source AI security tool to scan and fix vulnerabilities in your vibe-coded projects before you ship. AXguard by AwareXone.</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">awarexone/AXguard</guid>
-    </item>
-    <item>
-      <title>grape-dev/grape</title>
-      <link>https://github.com/grape-dev/grape</link>
-      <description>AI Native DevOps —— Turn Any Git Project into an AI-Driven Development Workflow with One Click</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">grape-dev/grape</guid>
-    </item>
-    <item>
-      <title>vercel-labs/tui</title>
-      <link>https://github.com/vercel-labs/tui</link>
-      <description>Fast terminal apps in TypeScript, compiled to native</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">vercel-labs/tui</guid>
-    </item>
-    <item>
-      <title>simplexai-labs/PolyStrata</title>
-      <link>https://github.com/simplexai-labs/PolyStrata</link>
-      <description>Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata&apos;s engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">simplexai-labs/PolyStrata</guid>
-    </item>
-    <item>
-      <title>memorax-ai/ScriptMem</title>
-      <link>https://github.com/memorax-ai/ScriptMem</link>
-      <description>(no description)</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">memorax-ai/ScriptMem</guid>
-    </item>
-    <item>
-      <title>xuliang2024/minitv</title>
-      <link>https://github.com/xuliang2024/minitv</link>
-      <description>开源的竖屏微短剧分发平台：短剧系统 / 短剧分销 / 短剧源码全开放，面向短剧出海。Open-source vertical micro-drama distribution platform (drama CMS + H5 + App). 同时提供短剧出海全链路服务：收款通道 / 短剧制作 / 系统定制 / 广告投放，欢迎咨询。</description>
-      <pubDate>Sat, 12 Dec 2026 14:56:30 GMT</pubDate>
-      <guid isPermaLink="false">xuliang2024/minitv</guid>
     </item>
   </channel>
 </rss>

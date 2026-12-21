@@ -5,8 +5,43 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:20:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:56:06 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>google/GNM</title>
+      <link>https://github.com/google/GNM</link>
+      <description>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:06 GMT</pubDate>
+      <guid isPermaLink="false">google/GNM</guid>
+    </item>
+    <item>
+      <title>fastrepl/anarlog</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:06 GMT</pubDate>
+      <guid isPermaLink="false">fastrepl/anarlog</guid>
+    </item>
+    <item>
+      <title>google-gemini/gemini-skills</title>
+      <link>https://github.com/google-gemini/gemini-skills</link>
+      <description>Skills for the Gemini API, SDK and model/agent interactions</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:06 GMT</pubDate>
+      <guid isPermaLink="false">google-gemini/gemini-skills</guid>
+    </item>
+    <item>
+      <title>lostfnm/hotd0g</title>
+      <link>https://github.com/lostfnm/hotd0g</link>
+      <description>(no description)</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:06 GMT</pubDate>
+      <guid isPermaLink="false">lostfnm/hotd0g</guid>
+    </item>
+    <item>
+      <title>Clash-Projects/LastWave-Desktop</title>
+      <link>https://github.com/Clash-Projects/LastWave-Desktop</link>
+      <description>YouTube Client built with Rust &amp; Tauri - infinite customization via community plugins.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:06 GMT</pubDate>
+      <guid isPermaLink="false">Clash-Projects/LastWave-Desktop</guid>
+    </item>
     <item>
       <title>the-shop/mitnc</title>
       <link>https://github.com/the-shop/mitnc</link>
@@ -566,83 +601,6 @@
       <description>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</description>
       <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
       <guid isPermaLink="false">ArnasDon/wacrm</guid>
-    </item>
-    <item>
-      <title>HKUDS/Game-Anything</title>
-      <link>https://github.com/HKUDS/Game-Anything</link>
-      <description>Game-Anything: Play Games. Learn Anything</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">HKUDS/Game-Anything</guid>
-    </item>
-    <item>
-      <title>VUILabsAI/Luna-Translator</title>
-      <link>https://github.com/VUILabsAI/Luna-Translator</link>
-      <description>The world&apos;s fastest real-time speech-to-speech simultaneous interpreting product &amp; open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS &amp; Android (Luna API, OpenAI Realtime, Gemini Live).</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">VUILabsAI/Luna-Translator</guid>
-    </item>
-    <item>
-      <title>koala73/worldmonitor</title>
-      <link>https://github.com/koala73/worldmonitor</link>
-      <description>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">koala73/worldmonitor</guid>
-    </item>
-    <item>
-      <title>Clash-Projects/LastWave-Native</title>
-      <link>https://github.com/Clash-Projects/LastWave-Native</link>
-      <description>Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons &amp; advanced audiophile features.</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">Clash-Projects/LastWave-Native</guid>
-    </item>
-    <item>
-      <title>atomsprout/vphone-windows</title>
-      <link>https://github.com/atomsprout/vphone-windows</link>
-      <description>Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">atomsprout/vphone-windows</guid>
-    </item>
-    <item>
-      <title>zhojyu/nedo</title>
-      <link>https://github.com/zhojyu/nedo</link>
-      <description>Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">zhojyu/nedo</guid>
-    </item>
-    <item>
-      <title>BilibiliSponsorBlock/plugin</title>
-      <link>https://github.com/BilibiliSponsorBlock/plugin</link>
-      <description>我将如闪电般空降！</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">BilibiliSponsorBlock/plugin</guid>
-    </item>
-    <item>
-      <title>MoyerZhang-Claude/link-downloader</title>
-      <link>https://github.com/MoyerZhang-Claude/link-downloader</link>
-      <description>链接解析下载器：视频和网盘链接解析下载，电脑版 + 安卓版（Python / Go）</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">MoyerZhang-Claude/link-downloader</guid>
-    </item>
-    <item>
-      <title>LingCore/WinShun</title>
-      <link>https://github.com/LingCore/WinShun</link>
-      <description>Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">LingCore/WinShun</guid>
-    </item>
-    <item>
-      <title>google-deepmind/formal-papers</title>
-      <link>https://github.com/google-deepmind/formal-papers</link>
-      <description>Open collection of machine-checked mathematical and computer science formalizations in Lean 4</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">google-deepmind/formal-papers</guid>
-    </item>
-    <item>
-      <title>Vendicated/DiscordPhoenixPatcher</title>
-      <link>https://github.com/Vendicated/DiscordPhoenixPatcher</link>
-      <description>Downloads and unlocks official Discord Phoenix builds on Desktop and Android</description>
-      <pubDate>Sun, 13 Dec 2026 13:38:15 GMT</pubDate>
-      <guid isPermaLink="false">Vendicated/DiscordPhoenixPatcher</guid>
     </item>
   </channel>
 </rss>

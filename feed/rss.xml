@@ -5,8 +5,71 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:56:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:52:32 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>doorlessai/explainer-video</title>
+      <link>https://github.com/doorlessai/explainer-video</link>
+      <description>Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp; Cursor.</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">doorlessai/explainer-video</guid>
+    </item>
+    <item>
+      <title>concord-net/FlClash</title>
+      <link>https://github.com/concord-net/FlClash</link>
+      <description>A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">concord-net/FlClash</guid>
+    </item>
+    <item>
+      <title>MengTo/Skills</title>
+      <link>https://github.com/MengTo/Skills</link>
+      <description>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">MengTo/Skills</guid>
+    </item>
+    <item>
+      <title>commaai/openpilot</title>
+      <link>https://github.com/commaai/openpilot</link>
+      <description>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">commaai/openpilot</guid>
+    </item>
+    <item>
+      <title>future-agi/omega</title>
+      <link>https://github.com/future-agi/omega</link>
+      <description>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">future-agi/omega</guid>
+    </item>
+    <item>
+      <title>future-agi/future-agi</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <description>Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">future-agi/future-agi</guid>
+    </item>
+    <item>
+      <title>0x4m4/hexstrike-ai</title>
+      <link>https://github.com/0x4m4/hexstrike-ai</link>
+      <description>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">0x4m4/hexstrike-ai</guid>
+    </item>
+    <item>
+      <title>mirabase/mirabase</title>
+      <link>https://github.com/mirabase/mirabase</link>
+      <description>An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">mirabase/mirabase</guid>
+    </item>
+    <item>
+      <title>lonely-dance-lab/viral-topic-distill</title>
+      <link>https://github.com/lonely-dance-lab/viral-topic-distill</link>
+      <description>找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：https://topic.aigce.com</description>
+      <pubDate>Tue, 22 Dec 2026 06:52:32 GMT</pubDate>
+      <guid isPermaLink="false">lonely-dance-lab/viral-topic-distill</guid>
+    </item>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
@@ -510,97 +573,6 @@
       <description>Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.</description>
       <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
       <guid isPermaLink="false">infinitary-labs/infinitary-apps</guid>
-    </item>
-    <item>
-      <title>gary23w/f-ck_data_brokers</title>
-      <link>https://github.com/gary23w/f-ck_data_brokers</link>
-      <description>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">gary23w/f-ck_data_brokers</guid>
-    </item>
-    <item>
-      <title>LewisOrton/tailremote</title>
-      <link>https://github.com/LewisOrton/tailremote</link>
-      <description>0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">LewisOrton/tailremote</guid>
-    </item>
-    <item>
-      <title>sai2fast/zword</title>
-      <link>https://github.com/sai2fast/zword</link>
-      <description>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">sai2fast/zword</guid>
-    </item>
-    <item>
-      <title>MiniMax-AI/MFlashKV</title>
-      <link>https://github.com/MiniMax-AI/MFlashKV</link>
-      <description>(no description)</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">MiniMax-AI/MFlashKV</guid>
-    </item>
-    <item>
-      <title>NVlabs/nanolize</title>
-      <link>https://github.com/NVlabs/nanolize</link>
-      <description>Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">NVlabs/nanolize</guid>
-    </item>
-    <item>
-      <title>abhinavxd/libredesk</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <description>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">abhinavxd/libredesk</guid>
-    </item>
-    <item>
-      <title>freedns-my/freedns</title>
-      <link>https://github.com/freedns-my/freedns</link>
-      <description>Free second-level domain registry - plain PHP 8.2 + MySQL</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">freedns-my/freedns</guid>
-    </item>
-    <item>
-      <title>Aditya1404Sal/wasmdroid</title>
-      <link>https://github.com/Aditya1404Sal/wasmdroid</link>
-      <description>📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">Aditya1404Sal/wasmdroid</guid>
-    </item>
-    <item>
-      <title>alpersamur3/asoft-ios-android</title>
-      <link>https://github.com/alpersamur3/asoft-ios-android</link>
-      <description>iOS in an Android app, Thats it :)</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">alpersamur3/asoft-ios-android</guid>
-    </item>
-    <item>
-      <title>tarpetos/mimvox</title>
-      <link>https://github.com/tarpetos/mimvox</link>
-      <description>Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">tarpetos/mimvox</guid>
-    </item>
-    <item>
-      <title>liebridunin1973/meshmuse</title>
-      <link>https://github.com/liebridunin1973/meshmuse</link>
-      <description>AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">liebridunin1973/meshmuse</guid>
-    </item>
-    <item>
-      <title>aporiafox/AI-Xue</title>
-      <link>https://github.com/aporiafox/AI-Xue</link>
-      <description>Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes &amp; scripts MIT.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">aporiafox/AI-Xue</guid>
-    </item>
-    <item>
-      <title>ArnasDon/wacrm</title>
-      <link>https://github.com/ArnasDon/wacrm</link>
-      <description>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:11 GMT</pubDate>
-      <guid isPermaLink="false">ArnasDon/wacrm</guid>
     </item>
   </channel>
 </rss>

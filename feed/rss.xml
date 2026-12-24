@@ -5,8 +5,78 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:52:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:25:37 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>LewisOrton/tailremote</title>
+      <link>https://github.com/LewisOrton/tailremote</link>
+      <description>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">LewisOrton/tailremote</guid>
+    </item>
+    <item>
+      <title>GuangYiDing/OPPO-Pad-Mini-macOS-Release</title>
+      <link>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</link>
+      <description>Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">GuangYiDing/OPPO-Pad-Mini-macOS-Release</guid>
+    </item>
+    <item>
+      <title>zlab-princeton-internal/writing-guide</title>
+      <link>https://github.com/zlab-princeton-internal/writing-guide</link>
+      <description>Paper writing guide for Zhuang Liu Lab @ Princeton University</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">zlab-princeton-internal/writing-guide</guid>
+    </item>
+    <item>
+      <title>SirilLM/siri-llm</title>
+      <link>https://github.com/SirilLM/siri-llm</link>
+      <description>Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">SirilLM/siri-llm</guid>
+    </item>
+    <item>
+      <title>TiElixir/blender-anything</title>
+      <link>https://github.com/TiElixir/blender-anything</link>
+      <description>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">TiElixir/blender-anything</guid>
+    </item>
+    <item>
+      <title>sai2fast/zword</title>
+      <link>https://github.com/sai2fast/zword</link>
+      <description>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">sai2fast/zword</guid>
+    </item>
+    <item>
+      <title>deepseek-ai/3FS</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <description> A high-performance distributed file system designed to address the challenges of AI training and inference workloads. </description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">deepseek-ai/3FS</guid>
+    </item>
+    <item>
+      <title>shengshu-ai/Vidu-S3</title>
+      <link>https://github.com/shengshu-ai/Vidu-S3</link>
+      <description>The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">shengshu-ai/Vidu-S3</guid>
+    </item>
+    <item>
+      <title>localtonet/elio</title>
+      <link>https://github.com/localtonet/elio</link>
+      <description>A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and Android.</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">localtonet/elio</guid>
+    </item>
+    <item>
+      <title>openbot-hub/openbot</title>
+      <link>https://github.com/openbot-hub/openbot</link>
+      <description>OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.</description>
+      <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
+      <guid isPermaLink="false">openbot-hub/openbot</guid>
+    </item>
     <item>
       <title>doorlessai/explainer-video</title>
       <link>https://github.com/doorlessai/explainer-video</link>
@@ -293,286 +363,6 @@
       <description>🎓 Path to a free self-taught education in Computer Science!</description>
       <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
       <guid isPermaLink="false">ossu/computer-science</guid>
-    </item>
-    <item>
-      <title>twobirdsfly/Hentai-Park</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <description>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">twobirdsfly/Hentai-Park</guid>
-    </item>
-    <item>
-      <title>Ray-lea/Argus</title>
-      <link>https://github.com/Ray-lea/Argus</link>
-      <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">Ray-lea/Argus</guid>
-    </item>
-    <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">BitterSecurity/Decepticon</guid>
-    </item>
-    <item>
-      <title>hindsightai/hindsight</title>
-      <link>https://github.com/hindsightai/hindsight</link>
-      <description>Hindsight: Agent Memory That Learns</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">hindsightai/hindsight</guid>
-    </item>
-    <item>
-      <title>Eynnzerr/TelemetryCleaner</title>
-      <link>https://github.com/Eynnzerr/TelemetryCleaner</link>
-      <description>基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">Eynnzerr/TelemetryCleaner</guid>
-    </item>
-    <item>
-      <title>XiaomingX/ai-money-maker-handbook</title>
-      <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
-      <description>ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">XiaomingX/ai-money-maker-handbook</guid>
-    </item>
-    <item>
-      <title>zed-industries/gpui</title>
-      <link>https://github.com/zed-industries/gpui</link>
-      <description>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">zed-industries/gpui</guid>
-    </item>
-    <item>
-      <title>bilalgursen/liquid-glass</title>
-      <link>https://github.com/bilalgursen/liquid-glass</link>
-      <description>Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">bilalgursen/liquid-glass</guid>
-    </item>
-    <item>
-      <title>spin311/epic-free-games-claim</title>
-      <link>https://github.com/spin311/epic-free-games-claim</link>
-      <description>Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome &amp; Firefox. Free and open source (GPL-3.0).</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">spin311/epic-free-games-claim</guid>
-    </item>
-    <item>
-      <title>wide-trace/open-higgsfield</title>
-      <link>https://github.com/wide-trace/open-higgsfield</link>
-      <description>A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">wide-trace/open-higgsfield</guid>
-    </item>
-    <item>
-      <title>danieldaeschle/rusty-teams</title>
-      <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <description>A fast, native Microsoft Teams chat client.</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">danieldaeschle/rusty-teams</guid>
-    </item>
-    <item>
-      <title>Misakago/langcore-live2d-studio</title>
-      <link>https://github.com/Misakago/langcore-live2d-studio</link>
-      <description>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">Misakago/langcore-live2d-studio</guid>
-    </item>
-    <item>
-      <title>Hithink-Tech-Org/Financial-API</title>
-      <link>https://github.com/Hithink-Tech-Org/Financial-API</link>
-      <description>同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">Hithink-Tech-Org/Financial-API</guid>
-    </item>
-    <item>
-      <title>Minglink/dsh-infinite-gen-n</title>
-      <link>https://github.com/Minglink/dsh-infinite-gen-n</link>
-      <description>无限N代 v2.8.0 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.3·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！有问题有建议欢迎提交PR</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">Minglink/dsh-infinite-gen-n</guid>
-    </item>
-    <item>
-      <title>margbug01/MyDouyin</title>
-      <link>https://github.com/margbug01/MyDouyin</link>
-      <description>开源原生抖音桌面客户端 &amp; 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin &amp; Hongguo Short Drama desktop client</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">margbug01/MyDouyin</guid>
-    </item>
-    <item>
-      <title>shanraisshan/claude-code-best-practice</title>
-      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <description>from vibe coding to agentic engineering - practice makes claude perfect</description>
-      <pubDate>Thu, 17 Dec 2026 06:09:51 GMT</pubDate>
-      <guid isPermaLink="false">shanraisshan/claude-code-best-practice</guid>
-    </item>
-    <item>
-      <title>tiann/iDroid</title>
-      <link>https://github.com/tiann/iDroid</link>
-      <description>Open an app. You&apos;re in iOS.</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">tiann/iDroid</guid>
-    </item>
-    <item>
-      <title>chaonengluo1999-prog/mmrt</title>
-      <link>https://github.com/chaonengluo1999-prog/mmrt</link>
-      <description>This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">chaonengluo1999-prog/mmrt</guid>
-    </item>
-    <item>
-      <title>skuza-oss/vodka</title>
-      <link>https://github.com/skuza-oss/vodka</link>
-      <description>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">skuza-oss/vodka</guid>
-    </item>
-    <item>
-      <title>openai/plugins</title>
-      <link>https://github.com/openai/plugins</link>
-      <description>OpenAI Plugins</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">openai/plugins</guid>
-    </item>
-    <item>
-      <title>openai/skills</title>
-      <link>https://github.com/openai/skills</link>
-      <description>Skills Catalog for Codex</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">openai/skills</guid>
-    </item>
-    <item>
-      <title>HamRadioDude/NanoVNA-DipStick</title>
-      <link>https://github.com/HamRadioDude/NanoVNA-DipStick</link>
-      <description>Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVNA-D</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">HamRadioDude/NanoVNA-DipStick</guid>
-    </item>
-    <item>
-      <title>AtomicBot-ai/Atomic-Chat</title>
-      <link>https://github.com/AtomicBot-ai/Atomic-Chat</link>
-      <description>Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">AtomicBot-ai/Atomic-Chat</guid>
-    </item>
-    <item>
-      <title>mermaid-js/mermaid</title>
-      <link>https://github.com/mermaid-js/mermaid</link>
-      <description>Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">mermaid-js/mermaid</guid>
-    </item>
-    <item>
-      <title>yusen-dev/living-ascii</title>
-      <link>https://github.com/yusen-dev/living-ascii</link>
-      <description>Bring a still image to life as a seamless ASCII loop — hundreds of thousands of strands swaying like a school of fish, with ASCII glyphs that turn with them. three.js + custom shaders.</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">yusen-dev/living-ascii</guid>
-    </item>
-    <item>
-      <title>CoderL98/hghub-plugins</title>
-      <link>https://github.com/CoderL98/hghub-plugins</link>
-      <description>HGhub HPP 1.0 单文件插件与订阅源</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">CoderL98/hghub-plugins</guid>
-    </item>
-    <item>
-      <title>Zen-Labs-Corp/hatamoto</title>
-      <link>https://github.com/Zen-Labs-Corp/hatamoto</link>
-      <description>Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">Zen-Labs-Corp/hatamoto</guid>
-    </item>
-    <item>
-      <title>allswebtech/hoprig</title>
-      <link>https://github.com/allswebtech/hoprig</link>
-      <description>Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.</description>
-      <pubDate>Wed, 16 Dec 2026 11:49:40 GMT</pubDate>
-      <guid isPermaLink="false">allswebtech/hoprig</guid>
-    </item>
-    <item>
-      <title>google/anneal</title>
-      <link>https://github.com/google/anneal</link>
-      <description>Formal verification for Rust programs in Lean 4</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">google/anneal</guid>
-    </item>
-    <item>
-      <title>Covex-Code/covex-neuron</title>
-      <link>https://github.com/Covex-Code/covex-neuron</link>
-      <description>Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">Covex-Code/covex-neuron</guid>
-    </item>
-    <item>
-      <title>Ikaleio/dubias</title>
-      <link>https://github.com/Ikaleio/dubias</link>
-      <description>Model fingerprint detection with a shared Web and Bun CLI reference bank</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">Ikaleio/dubias</guid>
-    </item>
-    <item>
-      <title>mikutyan4/P-Accept</title>
-      <link>https://github.com/mikutyan4/P-Accept</link>
-      <description>Calibrated paper acceptance probability &amp; positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">mikutyan4/P-Accept</guid>
-    </item>
-    <item>
-      <title>JoasASantos/Offensive-Security-AI-Models</title>
-      <link>https://github.com/JoasASantos/Offensive-Security-AI-Models</link>
-      <description>Uncensored AI models or those fine-tuned for cybersecurity tasks.</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">JoasASantos/Offensive-Security-AI-Models</guid>
-    </item>
-    <item>
-      <title>ryanbr/noop</title>
-      <link>https://github.com/ryanbr/noop</link>
-      <description>Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription.</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">ryanbr/noop</guid>
-    </item>
-    <item>
-      <title>codeWithNitish01/OpenUltron</title>
-      <link>https://github.com/codeWithNitish01/OpenUltron</link>
-      <description>Your own voice AI assistant (&quot;Ultron&quot;) for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford&apos;s OpenJarvis.</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">codeWithNitish01/OpenUltron</guid>
-    </item>
-    <item>
-      <title>LinkPass888/AirBeep</title>
-      <link>https://github.com/LinkPass888/AirBeep</link>
-      <description>Custom recording beep</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">LinkPass888/AirBeep</guid>
-    </item>
-    <item>
-      <title>yzddmr6/onepluspad-2pro-macos</title>
-      <link>https://github.com/yzddmr6/onepluspad-2pro-macos</link>
-      <description>在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">yzddmr6/onepluspad-2pro-macos</guid>
-    </item>
-    <item>
-      <title>Helldez/BigMoeOnEdge</title>
-      <link>https://github.com/Helldez/BigMoeOnEdge</link>
-      <description>Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">Helldez/BigMoeOnEdge</guid>
-    </item>
-    <item>
-      <title>sfumato-ai/seppia</title>
-      <link>https://github.com/sfumato-ai/seppia</link>
-      <description>Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B &amp; Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">sfumato-ai/seppia</guid>
-    </item>
-    <item>
-      <title>infinitary-labs/infinitary-apps</title>
-      <link>https://github.com/infinitary-labs/infinitary-apps</link>
-      <description>Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.</description>
-      <pubDate>Tue, 15 Dec 2026 19:40:43 GMT</pubDate>
-      <guid isPermaLink="false">infinitary-labs/infinitary-apps</guid>
     </item>
   </channel>
 </rss>

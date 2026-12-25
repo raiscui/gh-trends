@@ -5,8 +5,85 @@
     <link>https://github.com/mhadidg/gh-trends</link>
     <description>Automatically compiled list of trending GitHub repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:25:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:30:37 GMT</lastBuildDate>
     <generator>gh-trends-newsletter</generator>
+    <item>
+      <title>anomalyco/blood</title>
+      <link>https://github.com/anomalyco/blood</link>
+      <description>A stupidly fast language for building anything.</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">anomalyco/blood</guid>
+    </item>
+    <item>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <description>3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">sickn33/agentic-awesome-skills</guid>
+    </item>
+    <item>
+      <title>HKUDS/Vibe-Trading</title>
+      <link>https://github.com/HKUDS/Vibe-Trading</link>
+      <description>&quot;Vibe-Trading: Your Personal Trading Agent&quot;</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">HKUDS/Vibe-Trading</guid>
+    </item>
+    <item>
+      <title>Minglink/dsh-infinite-gen-n</title>
+      <link>https://github.com/Minglink/dsh-infinite-gen-n</link>
+      <description>无限N代 v3.1.6 - DeepSeek Harness 破甲插件（N3.6破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.5 兼容 · 破甲层秒开）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">Minglink/dsh-infinite-gen-n</guid>
+    </item>
+    <item>
+      <title>Ikaleio/dubias</title>
+      <link>https://github.com/Ikaleio/dubias</link>
+      <description>Model fingerprint detection with a shared Web and Bun CLI reference bank</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">Ikaleio/dubias</guid>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">kalil0321/reverse-api-engineer</guid>
+    </item>
+    <item>
+      <title>codeWithNitish01/OpenUltron</title>
+      <link>https://github.com/codeWithNitish01/OpenUltron</link>
+      <description>Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford&apos;s OpenJarvis.</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">codeWithNitish01/OpenUltron</guid>
+    </item>
+    <item>
+      <title>hacksider/Deep-Live-Cam</title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <description>real time face swap and one-click video deepfake with only a single image</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">hacksider/Deep-Live-Cam</guid>
+    </item>
+    <item>
+      <title>NVIDIA/garak</title>
+      <link>https://github.com/NVIDIA/garak</link>
+      <description>the LLM vulnerability scanner</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">NVIDIA/garak</guid>
+    </item>
+    <item>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">1jehuang/jcode</guid>
+    </item>
+    <item>
+      <title>uumit-ai/dsh-uumit-remote</title>
+      <link>https://github.com/uumit-ai/dsh-uumit-remote</link>
+      <description>(no description)</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:37 GMT</pubDate>
+      <guid isPermaLink="false">uumit-ai/dsh-uumit-remote</guid>
+    </item>
     <item>
       <title>LewisOrton/tailremote</title>
       <link>https://github.com/LewisOrton/tailremote</link>
@@ -52,7 +129,7 @@
     <item>
       <title>deepseek-ai/3FS</title>
       <link>https://github.com/deepseek-ai/3FS</link>
-      <description> A high-performance distributed file system designed to address the challenges of AI training and inference workloads. </description>
+      <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
       <pubDate>Thu, 24 Dec 2026 06:25:37 GMT</pubDate>
       <guid isPermaLink="false">deepseek-ai/3FS</guid>
     </item>
@@ -279,90 +356,6 @@
       <description>The #1 Open Source Pentest Harness</description>
       <pubDate>Sat, 19 Dec 2026 05:29:48 GMT</pubDate>
       <guid isPermaLink="false">openhackai/OpenHack</guid>
-    </item>
-    <item>
-      <title>wrong-nebula/sculta</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">wrong-nebula/sculta</guid>
-    </item>
-    <item>
-      <title>gelenmedya/rustyfiles</title>
-      <link>https://github.com/gelenmedya/rustyfiles</link>
-      <description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">gelenmedya/rustyfiles</guid>
-    </item>
-    <item>
-      <title>Koimsurai/Arke</title>
-      <link>https://github.com/Koimsurai/Arke</link>
-      <description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">Koimsurai/Arke</guid>
-    </item>
-    <item>
-      <title>mksglu/context-mode</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <description>Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">mksglu/context-mode</guid>
-    </item>
-    <item>
-      <title>magnitudedev/magnitude</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">magnitudedev/magnitude</guid>
-    </item>
-    <item>
-      <title>anshpay/simbox</title>
-      <link>https://github.com/anshpay/simbox</link>
-      <description>Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">anshpay/simbox</guid>
-    </item>
-    <item>
-      <title>RitOnchain/awesome-free-ai-apis</title>
-      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
-      <description>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">RitOnchain/awesome-free-ai-apis</guid>
-    </item>
-    <item>
-      <title>langbot-app/LangBot</title>
-      <link>https://github.com/langbot-app/LangBot</link>
-      <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">langbot-app/LangBot</guid>
-    </item>
-    <item>
-      <title>KeygraphHQ/shannon</title>
-      <link>https://github.com/KeygraphHQ/shannon</link>
-      <description>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">KeygraphHQ/shannon</guid>
-    </item>
-    <item>
-      <title>usemoss/moss</title>
-      <link>https://github.com/usemoss/moss</link>
-      <description>Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">usemoss/moss</guid>
-    </item>
-    <item>
-      <title>Rover1218/PixelPerch</title>
-      <link>https://github.com/Rover1218/PixelPerch</link>
-      <description>A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">Rover1218/PixelPerch</guid>
-    </item>
-    <item>
-      <title>ossu/computer-science</title>
-      <link>https://github.com/ossu/computer-science</link>
-      <description>🎓 Path to a free self-taught education in Computer Science!</description>
-      <pubDate>Fri, 18 Dec 2026 05:39:42 GMT</pubDate>
-      <guid isPermaLink="false">ossu/computer-science</guid>
     </item>
   </channel>
 </rss>
